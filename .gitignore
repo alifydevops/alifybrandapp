@@ -9,10 +9,13 @@ __pycache__/
 *.obj
 dist/
 build/
+target/
 # Dependencies
 .venv/
 venv/
 node_modules/
+.mypy_cache/
+.pytest_cache/
 # Logs and temp files
 *.log
 *.tmp
@@ -24,5 +27,14 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+# OS
+.DS_Store
+Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+.coverage
+# Gradle
+.gradle/
 # Original rules preserved
 *.log
