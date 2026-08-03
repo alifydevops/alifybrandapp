@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronic Editorial SaaS - Home</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Editorial<span class="accent">SaaS</span></span>
+            </a>
+            
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <i class="ph ph-list"></i>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="has-dropdown">
+                    <a href="services.html" class="nav-link">Services <i class="ph ph-caret-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="service-web-development.html">Web Development</a></li>
+                        <li><a href="service-wordpress.html">WordPress Development</a></li>
+                        <li><a href="service-shopify.html">Shopify Development</a></li>
+                        <li><a href="service-digital-marketing.html">Digital Marketing</a></li>
+                        <li><a href="service-seo.html">SEO</a></li>
+                        <li><a href="service-content-writing.html">Content Writing</a></li>
+                        <li><a href="service-ui-ux.html">UI/UX Design</a></li>
+                        <li><a href="service-logo-design.html">Logo Design</a></li>
+                        <li><a href="service-graphic-design.html">Graphic Design</a></li>
+                    </ul>
+                </li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="process.html" class="nav-link">Process</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="nav-cta">
+                <button class="btn btn-outline popup-trigger" data-popup="quote">Get a Quote</button>
+                <a href="start-project.html" class="btn btn-primary">Start a Project</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="eyebrow text-reveal">Welcome to the Future</p>
+                <h1 class="hero-title text-split">
+                    <span class="line">Transform Your Digital</span>
+                    <span class="line">Presence with Expert</span>
+                    <span class="line accent-text">Editorial Solutions</span>
+                </h1>
+                <p class="hero-description fade-in">We craft exceptional digital experiences through innovative web development, strategic marketing, and compelling design.</p>
+                <div class="hero-buttons fade-in">
+                    <a href="start-project.html" class="btn btn-primary btn-large">Start Your Project</a>
+                    <button class="btn btn-outline btn-large popup-trigger" data-popup="consultation">
+                        <i class="ph ph-play-circle"></i> Free Consultation
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual scroll-reveal">
+                <div class="floating-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-overview section" id="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <p class="eyebrow text-reveal">What We Do</p>
+                <h2 class="section-title text-split">Our Services</h2>
+                <p class="section-description fade-in">Comprehensive digital solutions tailored to your business needs</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card scroll-reveal" data-delay="0.1">
+                    <div class="service-icon">
+                        <i class="ph ph-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Custom websites built with cutting-edge technologies</p>
+                    <a href="service-web-development.html" class="service-link">Learn More <i class="ph ph-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card scroll-reveal" data-delay="0.2">
+                    <div class="service-icon">
+                        <i class="ph ph-wordpress-logo"></i>
+                    </div>
+                    <h3>WordPress Development</h3>
+                    <p>Powerful WordPress solutions for content-driven sites</p>
+                    <a href="service-wordpress.html" class="service-link">Learn More <i class="ph ph-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card scroll-reveal" data-delay="0.3">
+                    <div class="service-icon">
+                        <i class="ph ph-shopping-cart"></i>
+                    </div>
+                    <h3>Shopify Development</h3>
+                    <p>E-commerce stores that drive sales and growth</p>
+                    <a href="service-shopify.html" class="service-link">Learn More <i class="ph ph-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card scroll-reveal" data-delay="0.4">
+                    <div class="service-icon">
+                        <i class="ph ph-trend-up"></i>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Strategic campaigns that deliver measurable results</p>
+                    <a href="service-digital-marketing.html" class="service-link">Learn More <i class="ph ph-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card scroll-reveal" data-delay="0.5">
+                    <div class="service-icon">
+                        <i class="ph ph-magnifying-glass"></i>
+                    </div>
+                    <h3>SEO</h3>
+                    <p>Optimize your visibility and rank higher in search results</p>
+                    <a href="service-seo.html" class="service-link">Learn More <i class="ph ph-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card scroll-reveal" data-delay="0.6">
+                    <div class="service-icon">
+                        <i class="ph ph-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>User-centered design that engages and converts</p>
+                    <a href="service-ui-ux.html" class="service-link">Learn More <i class="ph ph-arrow-right"></i></a>
+                </div>
+            </div>
+            
+            <div class="text-center mt-2">
+                <a href="services.html" class="btn btn-outline">View All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="about-preview section section-alt">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image scroll-reveal">
+                    <div class="image-wrapper">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Crect fill='%23384166' width='800' height='600'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='48' fill='%23639D75'%3EAbout Us Image%3C/text%3E%3C/svg%3E" alt="About us team">
+                    </div>
+                </div>
+                <div class="about-content scroll-reveal">
+                    <p class="eyebrow">Who We Are</p>
+                    <h2 class="section-title">We're a Team of Digital Experts</h2>
+                    <p class="about-text">With years of experience in the industry, we've helped hundreds of businesses transform their digital presence. Our team combines creativity, technical expertise, and strategic thinking to deliver exceptional results.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="500">0</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="200">0</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="15">0</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                    </div>
+                    <a href="about.html" class="btn btn-primary">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Preview -->
+    <section class="process-preview section">
+        <div class="container">
+            <div class="section-header text-center">
+                <p class="eyebrow text-reveal">How We Work</p>
+                <h2 class="section-title text-split">Our Process</h2>
+                <p class="section-description fade-in">A proven methodology that delivers results</p>
+            </div>
+            
+            <div class="process-timeline">
+                <div class="process-step scroll-reveal" data-delay="0.1">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Discovery</h3>
+                        <p>We understand your goals, audience, and requirements</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" data-delay="0.2">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Strategy</h3>
+                        <p>We develop a customized plan tailored to your needs</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" data-delay="0.3">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Execution</h3>
+                        <p>Our experts bring the strategy to life with precision</p>
+                    </div>
+                </div>
+                
+                <div class="process-step scroll-reveal" data-delay="0.4">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Delivery</h3>
+                        <p>We launch and optimize for continuous improvement</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-2">
+                <a href="process.html" class="btn btn-outline">View Full Process</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Preview -->
+    <section class="portfolio-preview section section-alt">
+        <div class="container">
+            <div class="section-header text-center">
+                <p class="eyebrow text-reveal">Our Work</p>
+                <h2 class="section-title text-split">Featured Projects</h2>
+                <p class="section-description fade-in">Showcasing our best work across industries</p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item scroll-reveal" data-delay="0.1">
+                    <div class="portfolio-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect fill='%230B735F' width='600' height='400'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='32' fill='%23FFFFFF'%3EProject 1%3C/text%3E%3C/svg%3E" alt="Project 1">
+                        <div class="portfolio-overlay">
+                            <button class="btn btn-sm popup-trigger" data-popup="portfolio" data-project="1">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Shopify Development</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item scroll-reveal" data-delay="0.2">
+                    <div class="portfolio-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect fill='%23384166' width='600' height='400'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='32' fill='%23FFFFFF'%3EProject 2%3C/text%3E%3C/svg%3E" alt="Project 2">
+                        <div class="portfolio-overlay">
+                            <button class="btn btn-sm popup-trigger" data-popup="portfolio" data-project="2">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Corporate Website</h3>
+                        <p>Web Development</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item scroll-reveal" data-delay="0.3">
+                    <div class="portfolio-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3Crect fill='%23639D75' width='600' height='400'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='32' fill='%23FFFFFF'%3EProject 3%3C/text%3E%3C/svg%3E" alt="Project 3">
+                        <div class="portfolio-overlay">
+                            <button class="btn btn-sm popup-trigger" data-popup="portfolio" data-project="3">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Brand Identity</h3>
+                        <p>Logo & Graphic Design</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-2">
+                <a href="portfolio.html" class="btn btn-primary">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section">
+        <div class="container">
+            <div class="section-header text-center">
+                <p class="eyebrow text-reveal">Testimonials</p>
+                <h2 class="section-title text-split">What Clients Say</h2>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-card scroll-reveal">
+                    <div class="testimonial-content">
+                        <div class="testimonial-rating">
+                            <i class="ph ph-star-fill"></i>
+                            <i class="ph ph-star-fill"></i>
+                            <i class="ph ph-star-fill"></i>
+                            <i class="ph ph-star-fill"></i>
+                            <i class="ph ph-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">"Working with EditorialSaaS transformed our online presence. Their team delivered beyond our expectations."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle fill='%23639D75' cx='50' cy='50' r='50'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='40' fill='%23FFFFFF'%3EJD%3C/text%3E%3C/svg%3E" alt="John Doe">
+                        </div>
+                        <div class="author-info">
+                            <h4>John Doe</h4>
+                            <p>CEO, TechCorp</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section section-primary">
+        <div class="container">
+            <div class="cta-content text-center">
+                <h2 class="cta-title text-split">Ready to Start Your Project?</h2>
+                <p class="cta-description fade-in">Let's discuss how we can help you achieve your digital goals</p>
+                <div class="cta-buttons">
+                    <a href="start-project.html" class="btn btn-white btn-large">Start a Project</a>
+                    <a href="contact.html" class="btn btn-outline-white btn-large">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-text">Editorial<span class="accent">SaaS</span></span>
+                    </a>
+                    <p>Your partner in digital excellence. We create innovative solutions that drive growth and success.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="service-web-development.html">Web Development</a></li>
+                        <li><a href="service-wordpress.html">WordPress</a></li>
+                        <li><a href="service-shopify.html">Shopify</a></li>
+                        <li><a href="service-digital-marketing.html">Digital Marketing</a></li>
+                        <li><a href="service-seo.html">SEO</a></li>
+                        <li><a href="service-ui-ux.html">UI/UX Design</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="process.html">Process</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get the latest news and updates</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 EditorialSaaS. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Popups -->
+    
+    <!-- Get a Free Quote Popup -->
+    <div class="popup" id="quotePopup">
+        <div class="popup-overlay"></div>
+        <div class="popup-content">
+            <button class="popup-close" aria-label="Close popup"><i class="ph ph-x"></i></button>
+            <div class="popup-header">
+                <h3>Get a Free Quote</h3>
+                <p>Tell us about your project</p>
+            </div>
+            <form class="popup-form" id="quoteForm">
+                <div class="form-group">
+                    <label for="quoteName">Full Name</label>
+                    <input type="text" id="quoteName" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="quoteEmail">Email Address</label>
+                    <input type="email" id="quoteEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="quoteService">Service Interested In</label>
+                    <select id="quoteService" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="web-development">Web Development</option>
+                        <option value="wordpress">WordPress Development</option>
+                        <option value="shopify">Shopify Development</option>
+                        <option value="digital-marketing">Digital Marketing</option>
+                        <option value="seo">SEO</option>
+                        <option value="content-writing">Content Writing</option>
+                        <option value="ui-ux">UI/UX Design</option>
+                        <option value="logo-design">Logo Design</option>
+                        <option value="graphic-design">Graphic Design</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="quoteMessage">Project Details</label>
+                    <textarea id="quoteMessage" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Request Quote</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Free Consultation Popup -->
+    <div class="popup" id="consultationPopup">
+        <div class="popup-overlay"></div>
+        <div class="popup-content">
+            <button class="popup-close" aria-label="Close popup"><i class="ph ph-x"></i></button>
+            <div class="popup-header">
+                <h3>Free Consultation</h3>
+                <p>Schedule a 30-minute call with our experts</p>
+            </div>
+            <form class="popup-form" id="consultationForm">
+                <div class="form-group">
+                    <label for="consultName">Full Name</label>
+                    <input type="text" id="consultName" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="consultEmail">Email Address</label>
+                    <input type="email" id="consultEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="consultPhone">Phone Number</label>
+                    <input type="tel" id="consultPhone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="consultDate">Preferred Date</label>
+                    <input type="date" id="consultDate" name="date" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Schedule Consultation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Portfolio Quick View Popup -->
+    <div class="popup" id="portfolioPopup">
+        <div class="popup-overlay"></div>
+        <div class="popup-content popup-large">
+            <button class="popup-close" aria-label="Close popup"><i class="ph ph-x"></i></button>
+            <div class="portfolio-quick-view">
+                <div class="portfolio-image-large">
+                    <img src="" alt="Project preview" id="portfolioPreviewImage">
+                </div>
+                <div class="portfolio-details">
+                    <h3 id="portfolioTitle">Project Title</h3>
+                    <p id="portfolioDescription">Project description will appear here.</p>
+                    <div class="portfolio-meta">
+                        <span><strong>Client:</strong> <span id="portfolioClient">Client Name</span></span>
+                        <span><strong>Service:</strong> <span id="portfolioService">Service Type</span></span>
+                    </div>
+                    <a href="portfolio.html" class="btn btn-primary">View Full Case Study</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Exit Intent Popup -->
+    <div class="popup" id="exitIntentPopup">
+        <div class="popup-overlay"></div>
+        <div class="popup-content">
+            <button class="popup-close" aria-label="Close popup"><i class="ph ph-x"></i></button>
+            <div class="popup-header text-center">
+                <i class="ph ph-gift popup-icon"></i>
+                <h3>Wait! Get 10% Off Your First Project</h3>
+                <p>Subscribe to our newsletter and receive an exclusive discount</p>
+            </div>
+            <form class="popup-form" id="exitIntentForm">
+                <div class="form-group">
+                    <label for="exitEmail">Email Address</label>
+                    <input type="email" id="exitEmail" name="email" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Claim My Discount</button>
+                <button type="button" class="btn btn-text popup-close-btn">No thanks, I'll miss out</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success/Thank You Popup -->
+    <div class="popup" id="successPopup">
+        <div class="popup-overlay"></div>
+        <div class="popup-content">
+            <div class="popup-header text-center">
+                <i class="ph ph-check-circle success-icon"></i>
+                <h3>Thank You!</h3>
+                <p id="successMessage">Your submission has been received successfully.</p>
+            </div>
+            <button class="btn btn-primary btn-block popup-close-btn">Continue</button>
+        </div>
+    </div>
+
+    <!-- Cookie Consent Popup -->
+    <div class="cookie-consent" id="cookieConsent">
+        <div class="cookie-content">
+            <p>We use cookies to enhance your browsing experience and analyze our traffic. By continuing to use this site, you consent to our use of cookies.</p>
+            <div class="cookie-buttons">
+                <button class="btn btn-outline btn-sm" id="cookieDecline">Decline</button>
+                <button class="btn btn-primary btn-sm" id="cookieAccept">Accept All</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- GSAP & Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

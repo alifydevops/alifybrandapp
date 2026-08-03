@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Insights | Electronic Editorial SaaS</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="ph ph-lightning"></i>
+                <span>Electronic Editorial</span>
+            </a>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <i class="ph ph-list"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li class="dropdown">
+                    <a href="services.html">Services <i class="ph ph-caret-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="service-web-dev.html">Web Development</a></li>
+                        <li><a href="service-wordpress.html">WordPress Development</a></li>
+                        <li><a href="service-shopify.html">Shopify Development</a></li>
+                        <li><a href="service-digital-marketing.html">Digital Marketing</a></li>
+                        <li><a href="service-seo.html">SEO</a></li>
+                        <li><a href="service-content.html">Content Writing</a></li>
+                        <li><a href="service-ui-ux.html">UI/UX Design</a></li>
+                        <li><a href="service-logo.html">Logo Design</a></li>
+                        <li><a href="service-graphic.html">Graphic Design</a></li>
+                    </ul>
+                </li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="process.html">Process</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="btn btn-primary open-quote-popup">Get a Quote</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="eyebrow">Latest News</p>
+                <h1 class="split-text">Blog & Insights</h1>
+                <p class="hero-subtitle">Expert advice, industry trends, and digital marketing tips</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="section newsletter-section bg-primary text-white">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-icon">
+                    <i class="ph ph-envelope-simple"></i>
+                </div>
+                <div class="newsletter-text">
+                    <h3>Subscribe to Our Newsletter</h3>
+                    <p>Get the latest insights, tips, and trends delivered to your inbox weekly.</p>
+                </div>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-light">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Filter -->
+    <section class="section">
+        <div class="container">
+            <div class="blog-filters">
+                <button class="filter-btn active" data-filter="all">All Posts</button>
+                <button class="filter-btn" data-filter="web-dev">Web Development</button>
+                <button class="filter-btn" data-filter="marketing">Digital Marketing</button>
+                <button class="filter-btn" data-filter="seo">SEO</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="business">Business</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Post -->
+    <section class="section">
+        <div class="container">
+            <div class="featured-post fade-in">
+                <div class="featured-image">
+                    <div class="image-placeholder">
+                        <i class="ph ph-article"></i>
+                        <span>Featured Post Image</span>
+                    </div>
+                    <span class="featured-badge">Featured</span>
+                </div>
+                <div class="featured-content">
+                    <div class="post-meta">
+                        <span class="post-category">Web Development</span>
+                        <span class="post-date"><i class="ph ph-calendar"></i> January 15, 2024</span>
+                        <span class="post-read-time"><i class="ph ph-clock"></i> 8 min read</span>
+                    </div>
+                    <h2>The Future of Web Development: Trends to Watch in 2024</h2>
+                    <p>Discover the cutting-edge technologies and methodologies that will shape the web development landscape this year. From AI integration to progressive web apps, stay ahead of the curve.</p>
+                    <a href="blog-single.html" class="btn btn-primary">Read More <i class="ph ph-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Blog Post 1 -->
+                <article class="blog-card fade-in" data-category="web-dev">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="ph ph-code"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Web Development</span>
+                            <span class="post-date">January 12, 2024</span>
+                        </div>
+                        <h3>10 Essential JavaScript Frameworks for Modern Web Development</h3>
+                        <p>Explore the top JavaScript frameworks that are revolutionizing how we build web applications in 2024.</p>
+                        <a href="blog-single.html" class="link-arrow">Read More <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card fade-in" data-category="marketing">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="ph ph-trend-up"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Digital Marketing</span>
+                            <span class="post-date">January 10, 2024</span>
+                        </div>
+                        <h3>How to Create a Winning Digital Marketing Strategy</h3>
+                        <p>Learn the step-by-step process to develop a comprehensive digital marketing strategy that drives results.</p>
+                        <a href="blog-single.html" class="link-arrow">Read More <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card fade-in" data-category="seo">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="ph ph-magnifying-glass"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">SEO</span>
+                            <span class="post-date">January 8, 2024</span>
+                        </div>
+                        <h3>SEO Best Practices for 2024: What's Changed?</h3>
+                        <p>Stay updated with the latest SEO algorithms and best practices to keep your website ranking high.</p>
+                        <a href="blog-single.html" class="link-arrow">Read More <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card fade-in" data-category="design">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="ph ph-paint-brush-broad"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Design</span>
+                            <span class="post-date">January 5, 2024</span>
+                        </div>
+                        <h3>UI/UX Design Principles That Convert Visitors into Customers</h3>
+                        <p>Master the art of user-centered design with these proven principles that boost conversion rates.</p>
+                        <a href="blog-single.html" class="link-arrow">Read More <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card fade-in" data-category="business">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="ph ph-briefcase"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Business</span>
+                            <span class="post-date">January 3, 2024</span>
+                        </div>
+                        <h3>Scaling Your Business: When to Invest in Digital Transformation</h3>
+                        <p>Understand the key indicators that it's time to invest in digital solutions to scale your business effectively.</p>
+                        <a href="blog-single.html" class="link-arrow">Read More <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card fade-in" data-category="web-dev">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="ph ph-wordpress-logo"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Web Development</span>
+                            <span class="post-date">December 28, 2023</span>
+                        </div>
+                        <h3>WordPress vs Custom Development: Which is Right for You?</h3>
+                        <p>A comprehensive comparison to help you choose the best platform for your next web project.</p>
+                        <a href="blog-single.html" class="link-arrow">Read More <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 7 -->
+                <article class="blog-card fade-in" data-category="marketing">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="ph ph-share-network"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Digital Marketing</span>
+                            <span class="post-date">December 25, 2023</span>
+                        </div>
+                        <h3>Social Media Marketing Trends You Can't Ignore</h3>
+                        <p>Discover the latest social media trends and how to leverage them for maximum engagement and ROI.</p>
+                        <a href="blog-single.html" class="link-arrow">Read More <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 8 -->
+                <article class="blog-card fade-in" data-category="seo">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="ph ph-file-search"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">SEO</span>
+                            <span class="post-date">December 22, 2023</span>
+                        </div>
+                        <h3>Local SEO: How to Dominate Your Local Market</h3>
+                        <p>Proven strategies to improve your local search visibility and attract more customers from your area.</p>
+                        <a href="blog-single.html" class="link-arrow">Read More <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <button class="page-btn"><i class="ph ph-caret-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section bg-primary text-white">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Need Expert Help?</h2>
+                <p>Our team of experts is ready to help you achieve your digital goals.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-light open-project-popup">Start a Project</button>
+                    <a href="contact.html" class="btn btn-outline-light">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="ph ph-lightning"></i>
+                        <span>Electronic Editorial</span>
+                    </a>
+                    <p>Empowering businesses with innovative digital solutions since 2020.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="service-web-dev.html">Web Development</a></li>
+                        <li><a href="service-wordpress.html">WordPress Development</a></li>
+                        <li><a href="service-shopify.html">Shopify Development</a></li>
+                        <li><a href="service-digital-marketing.html">Digital Marketing</a></li>
+                        <li><a href="service-seo.html">SEO</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="process.html">Process</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Electronic Editorial. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Get a Quote Popup -->
+    <div id="quote-popup" class="popup">
+        <div class="popup-overlay"></div>
+        <div class="popup-content">
+            <button class="popup-close" aria-label="Close">&times;</button>
+            <div class="popup-header">
+                <i class="ph ph-currency-dollar"></i>
+                <h3>Get a Free Quote</h3>
+                <p>Tell us about your project and we'll get back to you within 24 hours</p>
+            </div>
+            <form class="popup-form" id="quote-form">
+                <div class="form-group">
+                    <label for="quote-name">Full Name</label>
+                    <input type="text" id="quote-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="quote-email">Email Address</label>
+                    <input type="email" id="quote-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="quote-service">Service Needed</label>
+                    <select id="quote-service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="web-dev">Web Development</option>
+                        <option value="wordpress">WordPress Development</option>
+                        <option value="shopify">Shopify Development</option>
+                        <option value="digital-marketing">Digital Marketing</option>
+                        <option value="seo">SEO</option>
+                        <option value="content">Content Writing</option>
+                        <option value="ui-ux">UI/UX Design</option>
+                        <option value="logo">Logo Design</option>
+                        <option value="graphic">Graphic Design</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="quote-budget">Budget Range</label>
+                    <select id="quote-budget" name="budget">
+                        <option value="">Select budget range</option>
+                        <option value="under-5k">Under $5,000</option>
+                        <option value="5k-10k">$5,000 - $10,000</option>
+                        <option value="10k-25k">$10,000 - $25,000</option>
+                        <option value="25k-50k">$25,000 - $50,000</option>
+                        <option value="over-50k">Over $50,000</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="quote-message">Project Details</label>
+                    <textarea id="quote-message" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Request Quote</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Start a Project Popup -->
+    <div id="project-popup" class="popup">
+        <div class="popup-overlay"></div>
+        <div class="popup-content popup-large">
+            <button class="popup-close" aria-label="Close">&times;</button>
+            <div class="popup-header">
+                <i class="ph ph-rocket-launch"></i>
+                <h3>Start Your Project</h3>
+                <p>Let's create something amazing together</p>
+            </div>
+            <form class="popup-form" id="project-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="project-name">Full Name</label>
+                        <input type="text" id="project-name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="project-email">Email Address</label>
+                        <input type="email" id="project-email" name="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="project-company">Company Name</label>
+                        <input type="text" id="project-company" name="company">
+                    </div>
+                    <div class="form-group">
+                        <label for="project-phone">Phone Number</label>
+                        <input type="tel" id="project-phone" name="phone">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="project-service">Primary Service</label>
+                    <select id="project-service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="web-dev">Web Development</option>
+                        <option value="wordpress">WordPress Development</option>
+                        <option value="shopify">Shopify Development</option>
+                        <option value="digital-marketing">Digital Marketing</option>
+                        <option value="seo">SEO</option>
+                        <option value="content">Content Writing</option>
+                        <option value="ui-ux">UI/UX Design</option>
+                        <option value="logo">Logo Design</option>
+                        <option value="graphic">Graphic Design</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="project-goals">Project Goals</label>
+                    <textarea id="project-goals" name="goals" rows="3" placeholder="What do you want to achieve?" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="project-timeline">Expected Timeline</label>
+                    <select id="project-timeline" name="timeline">
+                        <option value="">When do you need this completed?</option>
+                        <option value="asap">As soon as possible</option>
+                        <option value="1-month">Within 1 month</option>
+                        <option value="3-months">Within 3 months</option>
+                        <option value="6-months">Within 6 months</option>
+                        <option value="flexible">Flexible</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="project-budget">Budget Range</label>
+                    <select id="project-budget" name="budget">
+                        <option value="">Select budget range</option>
+                        <option value="under-5k">Under $5,000</option>
+                        <option value="5k-10k">$5,000 - $10,000</option>
+                        <option value="10k-25k">$10,000 - $25,000</option>
+                        <option value="25k-50k">$25,000 - $50,000</option>
+                        <option value="over-50k">Over $50,000</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="project-message">Additional Details</label>
+                    <textarea id="project-message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Submit Project Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Popup -->
+    <div id="success-popup" class="popup">
+        <div class="popup-overlay"></div>
+        <div class="popup-content popup-small">
+            <button class="popup-close" aria-label="Close">&times;</button>
+            <div class="success-message">
+                <i class="ph ph-check-circle"></i>
+                <h3>Thank You!</h3>
+                <p>Your submission has been received successfully. We'll get back to you within 24 hours.</p>
+                <button class="btn btn-primary close-success">Got it!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Exit Intent Popup -->
+    <div id="exit-popup" class="popup">
+        <div class="popup-overlay"></div>
+        <div class="popup-content popup-small">
+            <button class="popup-close" aria-label="Close">&times;</button>
+            <div class="exit-content">
+                <i class="ph ph-gift"></i>
+                <h3>Wait! Before You Go...</h3>
+                <p>Get a free consultation with our experts. No commitment required!</p>
+                <button class="btn btn-primary open-consult-popup">Claim Free Consultation</button>
+                <button class="btn btn-text close-exit">No thanks, I'll miss out</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Free Consultation Popup -->
+    <div id="consult-popup" class="popup">
+        <div class="popup-overlay"></div>
+        <div class="popup-content">
+            <button class="popup-close" aria-label="Close">&times;</button>
+            <div class="popup-header">
+                <i class="ph ph-chats-circle"></i>
+                <h3>Free Consultation</h3>
+                <p>Schedule a 30-minute call with our experts</p>
+            </div>
+            <form class="popup-form" id="consult-form">
+                <div class="form-group">
+                    <label for="consult-name">Full Name</label>
+                    <input type="text" id="consult-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="consult-email">Email Address</label>
+                    <input type="email" id="consult-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="consult-date">Preferred Date</label>
+                    <input type="date" id="consult-date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="consult-time">Preferred Time</label>
+                    <select id="consult-time" name="time" required>
+                        <option value="">Select a time</option>
+                        <option value="9am">9:00 AM</option>
+                        <option value="10am">10:00 AM</option>
+                        <option value="11am">11:00 AM</option>
+                        <option value="1pm">1:00 PM</option>
+                        <option value="2pm">2:00 PM</option>
+                        <option value="3pm">3:00 PM</option>
+                        <option value="4pm">4:00 PM</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="consult-topic">Discussion Topic</label>
+                    <textarea id="consult-topic" name="topic" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Schedule Consultation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Cookie Consent -->
+    <div id="cookie-consent" class="cookie-consent">
+        <div class="container">
+            <div class="cookie-content">
+                <p>We use cookies to improve your experience. By continuing, you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+                <div class="cookie-buttons">
+                    <button class="btn btn-primary accept-cookies">Accept</button>
+                    <button class="btn btn-outline decline-cookies">Decline</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

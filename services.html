@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Electronic Editorial SaaS</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Editorial<span class="accent">SaaS</span></span>
+            </a>
+            
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <i class="ph ph-list"></i>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="has-dropdown">
+                    <a href="services.html" class="nav-link active">Services <i class="ph ph-caret-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="service-web-development.html">Web Development</a></li>
+                        <li><a href="service-wordpress.html">WordPress Development</a></li>
+                        <li><a href="service-shopify.html">Shopify Development</a></li>
+                        <li><a href="service-digital-marketing.html">Digital Marketing</a></li>
+                        <li><a href="service-seo.html">SEO</a></li>
+                        <li><a href="service-content-writing.html">Content Writing</a></li>
+                        <li><a href="service-ui-ux.html">UI/UX Design</a></li>
+                        <li><a href="service-logo-design.html">Logo Design</a></li>
+                        <li><a href="service-graphic-design.html">Graphic Design</a></li>
+                    </ul>
+                </li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="process.html" class="nav-link">Process</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="nav-cta">
+                <button class="btn btn-outline popup-trigger" data-popup="quote">Get a Quote</button>
+                <a href="start-project.html" class="btn btn-primary">Start a Project</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header section">
+        <div class="container text-center">
+            <p class="eyebrow text-reveal">Our Expertise</p>
+            <h1 class="text-split">
+                <span class="line">Comprehensive Digital</span>
+                <span class="line">Services</span>
+            </h1>
+            <p class="page-description fade-in">From web development to digital marketing, we offer end-to-end solutions to elevate your business</p>
+        </div>
+    </section>
+
+    <!-- All Services Grid -->
+    <section class="services-all section">
+        <div class="container">
+            <div class="services-grid-large">
+                <!-- Web Development -->
+                <div class="service-card-large scroll-reveal" data-delay="0.1">
+                    <div class="service-card-content">
+                        <div class="service-icon-large">
+                            <i class="ph ph-code"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Custom websites built with cutting-edge technologies like React, Vue, and Node.js. We create fast, scalable, and secure web applications tailored to your business needs.</p>
+                        <ul class="service-features">
+                            <li><i class="ph ph-check"></i> Custom Web Applications</li>
+                            <li><i class="ph ph-check"></i> Responsive Design</li>
+                            <li><i class="ph ph-check"></i> API Integration</li>
+                            <li><i class="ph ph-check"></i> Performance Optimization</li>
+                        </ul>
+                        <div class="service-card-footer">
+                            <a href="service-web-development.html" class="btn btn-primary">Learn More</a>
+                            <a href="start-project.html" class="btn btn-outline">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- WordPress Development -->
+                <div class="service-card-large scroll-reveal" data-delay="0.2">
+                    <div class="service-card-content">
+                        <div class="service-icon-large">
+                            <i class="ph ph-wordpress-logo"></i>
+                        </div>
+                        <h3>WordPress Development</h3>
+                        <p>Powerful WordPress solutions including custom themes, plugins, and WooCommerce stores. Perfect for content-driven websites and blogs.</p>
+                        <ul class="service-features">
+                            <li><i class="ph ph-check"></i> Custom Theme Development</li>
+                            <li><i class="ph ph-check"></i> Plugin Development</li>
+                            <li><i class="ph ph-check"></i> WooCommerce Stores</li>
+                            <li><i class="ph ph-check"></i> Migration & Maintenance</li>
+                        </ul>
+                        <div class="service-card-footer">
+                            <a href="service-wordpress.html" class="btn btn-primary">Learn More</a>
+                            <a href="start-project.html" class="btn btn-outline">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Shopify Development -->
+                <div class="service-card-large scroll-reveal" data-delay="0.3">
+                    <div class="service-card-content">
+                        <div class="service-icon-large">
+                            <i class="ph ph-shopping-cart"></i>
+                        </div>
+                        <h3>Shopify Development</h3>
+                        <p>E-commerce stores that drive sales. Custom Shopify themes, app integrations, and store optimization for maximum conversions.</p>
+                        <ul class="service-features">
+                            <li><i class="ph ph-check"></i> Custom Shopify Themes</li>
+                            <li><i class="ph ph-check"></i> App Integration</li>
+                            <li><i class="ph ph-check"></i> Store Migration</li>
+                            <li><i class="ph ph-check"></i> Conversion Optimization</li>
+                        </ul>
+                        <div class="service-card-footer">
+                            <a href="service-shopify.html" class="btn btn-primary">Learn More</a>
+                            <a href="start-project.html" class="btn btn-outline">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Digital Marketing -->
+                <div class="service-card-large scroll-reveal" data-delay="0.4">
+                    <div class="service-card-content">
+                        <div class="service-icon-large">
+                            <i class="ph ph-trend-up"></i>
+                        </div>
+                        <h3>Digital Marketing</h3>
+                        <p>Strategic campaigns across multiple channels. PPC, social media marketing, email campaigns, and content marketing that deliver ROI.</p>
+                        <ul class="service-features">
+                            <li><i class="ph ph-check"></i> PPC Advertising</li>
+                            <li><i class="ph ph-check"></i> Social Media Marketing</li>
+                            <li><i class="ph ph-check"></i> Email Campaigns</li>
+                            <li><i class="ph ph-check"></i> Content Marketing</li>
+                        </ul>
+                        <div class="service-card-footer">
+                            <a href="service-digital-marketing.html" class="btn btn-primary">Learn More</a>
+                            <a href="start-project.html" class="btn btn-outline">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- SEO -->
+                <div class="service-card-large scroll-reveal" data-delay="0.5">
+                    <div class="service-card-content">
+                        <div class="service-icon-large">
+                            <i class="ph ph-magnifying-glass"></i>
+                        </div>
+                        <h3>SEO</h3>
+                        <p>Improve your search engine rankings and drive organic traffic. Comprehensive SEO audits, keyword research, and on-page optimization.</p>
+                        <ul class="service-features">
+                            <li><i class="ph ph-check"></i> SEO Audits</li>
+                            <li><i class="ph ph-check"></i> Keyword Research</li>
+                            <li><i class="ph ph-check"></i> On-Page Optimization</li>
+                            <li><i class="ph ph-check"></i> Link Building</li>
+                        </ul>
+                        <div class="service-card-footer">
+                            <a href="service-seo.html" class="btn btn-primary">Learn More</a>
+                            <a href="start-project.html" class="btn btn-outline">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Content Writing -->
+                <div class="service-card-large scroll-reveal" data-delay="0.6">
+                    <div class="service-card-content">
+                        <div class="service-icon-large">
+                            <i class="ph ph-pen-nib"></i>
+                        </div>
+                        <h3>Content Writing</h3>
+                        <p>Engaging content that resonates with your audience. Blog posts, website copy, product descriptions, and technical writing.</p>
+                        <ul class="service-features">
+                            <li><i class="ph ph-check"></i> Blog Posts & Articles</li>
+                            <li><i class="ph ph-check"></i> Website Copy</li>
+                            <li><i class="ph ph-check"></i> Product Descriptions</li>
+                            <li><i class="ph ph-check"></i> Technical Writing</li>
+                        </ul>
+                        <div class="service-card-footer">
+                            <a href="service-content-writing.html" class="btn btn-primary">Learn More</a>
+                            <a href="start-project.html" class="btn btn-outline">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- UI/UX Design -->
+                <div class="service-card-large scroll-reveal" data-delay="0.7">
+                    <div class="service-card-content">
+                        <div class="service-icon-large">
+                            <i class="ph ph-paint-brush"></i>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>User-centered design that engages and converts. Wireframes, prototypes, and beautiful interfaces that enhance user experience.</p>
+                        <ul class="service-features">
+                            <li><i class="ph ph-check"></i> User Research</li>
+                            <li><i class="ph ph-check"></i> Wireframing & Prototyping</li>
+                            <li><i class="ph ph-check"></i> Visual Design</li>
+                            <li><i class="ph ph-check"></i> Usability Testing</li>
+                        </ul>
+                        <div class="service-card-footer">
+                            <a href="service-ui-ux.html" class="btn btn-primary">Learn More</a>
+                            <a href="start-project.html" class="btn btn-outline">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Logo Design -->
+                <div class="service-card-large scroll-reveal" data-delay="0.8">
+                    <div class="service-card-content">
+                        <div class="service-icon-large">
+                            <i class="ph ph-star"></i>
+                        </div>
+                        <h3>Logo Design</h3>
+                        <p>Memorable logos that represent your brand identity. Unique, versatile designs that work across all platforms and mediums.</p>
+                        <ul class="service-features">
+                            <li><i class="ph ph-check"></i> Custom Logo Design</li>
+                            <li><i class="ph ph-check"></i> Brand Guidelines</li>
+                            <li><i class="ph ph-check"></i> Multiple Concepts</li>
+                            <li><i class="ph ph-check"></i> All File Formats</li>
+                        </ul>
+                        <div class="service-card-footer">
+                            <a href="service-logo-design.html" class="btn btn-primary">Learn More</a>
+                            <a href="start-project.html" class="btn btn-outline">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Graphic Design -->
+                <div class="service-card-large scroll-reveal" data-delay="0.9">
+                    <div class="service-card-content">
+                        <div class="service-icon-large">
+                            <i class="ph ph-image"></i>
+                        </div>
+                        <h3>Graphic Design</h3>
+                        <p>Creative visual solutions for your brand. Marketing materials, social media graphics, presentations, and print design.</p>
+                        <ul class="service-features">
+                            <li><i class="ph ph-check"></i> Marketing Materials</li>
+                            <li><i class="ph ph-check"></i> Social Media Graphics</li>
+                            <li><i class="ph ph-check"></i> Presentation Design</li>
+                            <li><i class="ph ph-check"></i> Print Design</li>
+                        </ul>
+                        <div class="service-card-footer">
+                            <a href="service-graphic-design.html" class="btn btn-primary">Learn More</a>
+                            <a href="start-project.html" class="btn btn-outline">Get Started</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section section-primary">
+        <div class="container">
+            <div class="cta-content text-center">
+                <h2 class="cta-title text-split">Ready to Get Started?</h2>
+                <p class="cta-description fade-in">Let's discuss which services are right for your project</p>
+                <div class="cta-buttons">
+                    <a href="start-project.html" class="btn btn-white btn-large">Start a Project</a>
+                    <button class="btn btn-outline-white btn-large popup-trigger" data-popup="quote">Get a Free Quote</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as index.html) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-text">Editorial<span class="accent">SaaS</span></span>
+                    </a>
+                    <p>Your partner in digital excellence. We create innovative solutions that drive growth and success.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="service-web-development.html">Web Development</a></li>
+                        <li><a href="service-wordpress.html">WordPress</a></li>
+                        <li><a href="service-shopify.html">Shopify</a></li>
+                        <li><a href="service-digital-marketing.html">Digital Marketing</a></li>
+                        <li><a href="service-seo.html">SEO</a></li>
+                        <li><a href="service-ui-ux.html">UI/UX Design</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="process.html">Process</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get the latest news and updates</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 EditorialSaaS. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Popups (same as index.html) -->
+    <div class="popup" id="quotePopup">
+        <div class="popup-overlay"></div>
+        <div class="popup-content">
+            <button class="popup-close" aria-label="Close popup"><i class="ph ph-x"></i></button>
+            <div class="popup-header">
+                <h3>Get a Free Quote</h3>
+                <p>Tell us about your project</p>
+            </div>
+            <form class="popup-form" id="quoteForm">
+                <div class="form-group">
+                    <label for="quoteName">Full Name</label>
+                    <input type="text" id="quoteName" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="quoteEmail">Email Address</label>
+                    <input type="email" id="quoteEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="quoteService">Service Interested In</label>
+                    <select id="quoteService" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="web-development">Web Development</option>
+                        <option value="wordpress">WordPress Development</option>
+                        <option value="shopify">Shopify Development</option>
+                        <option value="digital-marketing">Digital Marketing</option>
+                        <option value="seo">SEO</option>
+                        <option value="content-writing">Content Writing</option>
+                        <option value="ui-ux">UI/UX Design</option>
+                        <option value="logo-design">Logo Design</option>
+                        <option value="graphic-design">Graphic Design</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="quoteMessage">Project Details</label>
+                    <textarea id="quoteMessage" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Request Quote</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="popup" id="successPopup">
+        <div class="popup-overlay"></div>
+        <div class="popup-content">
+            <div class="popup-header text-center">
+                <i class="ph ph-check-circle success-icon"></i>
+                <h3>Thank You!</h3>
+                <p id="successMessage">Your submission has been received successfully.</p>
+            </div>
+            <button class="btn btn-primary btn-block popup-close-btn">Continue</button>
+        </div>
+    </div>
+
+    <div class="cookie-consent" id="cookieConsent">
+        <div class="cookie-content">
+            <p>We use cookies to enhance your browsing experience and analyze our traffic. By continuing to use this site, you consent to our use of cookies.</p>
+            <div class="cookie-buttons">
+                <button class="btn btn-outline btn-sm" id="cookieDecline">Decline</button>
+                <button class="btn btn-primary btn-sm" id="cookieAccept">Accept All</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- GSAP & Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
