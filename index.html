@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALIFY — Digital Agency | Web Development, Design & Marketing</title>
+  <meta name="description" content="ALIFY is a full-service digital agency specializing in web development, UI/UX design, digital marketing, SEO, and branding.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&family=Outfit:wght@200;300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/premium.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loader">
+    <div class="loader__text">ALIF<span>Y</span></div>
+    <div class="loader__bar"><div class="loader__bar-fill"></div></div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress"></div>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">ALIF<span>Y</span></a>
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li><a href="index.html" class="header__nav-link active">Home</a></li>
+          <li><a href="about.html" class="header__nav-link">About</a></li>
+          <li><a href="services.html" class="header__nav-link">Services</a></li>
+          <li><a href="portfolio.html" class="header__nav-link">Work</a></li>
+          <li><a href="blog.html" class="header__nav-link">Blog</a></li>
+          <li><a href="pricing.html" class="header__nav-link">Pricing</a></li>
+          <li><a href="contact.html" class="header__nav-link">Contact</a></li>
+        </ul>
+        <a href="start-project.html" class="header__cta btn-premium">Start a Project</a>
+      </nav>
+      <button class="header__menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== PREMIUM MOBILE MENU ===== -->
+  <nav class="mobile-nav-premium" id="mobile-nav">
+    <ul class="mobile-nav-premium__list">
+      <li class="mobile-nav-premium__item"><a href="index.html" class="mobile-nav-premium__link">Home</a></li>
+      <li class="mobile-nav-premium__item"><a href="about.html" class="mobile-nav-premium__link">About</a></li>
+      <li class="mobile-nav-premium__item"><a href="services.html" class="mobile-nav-premium__link">Services</a></li>
+      <li class="mobile-nav-premium__item"><a href="portfolio.html" class="mobile-nav-premium__link">Work</a></li>
+      <li class="mobile-nav-premium__item"><a href="blog.html" class="mobile-nav-premium__link">Blog</a></li>
+      <li class="mobile-nav-premium__item"><a href="pricing.html" class="mobile-nav-premium__link">Pricing</a></li>
+      <li class="mobile-nav-premium__item"><a href="contact.html" class="mobile-nav-premium__link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav-premium__cta">
+      <a href="start-project.html" class="btn btn--primary btn--lg btn-premium">Start a Project <i class="ph ph-arrow-right"></i></a>
+    </div>
+    <div class="mobile-nav-premium__social">
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="Dribbble"><i class="ph ph-dribbble-logo"></i></a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" style="background-image: url('assets/images/about/agency-office.jpg'); background-size: cover; background-position: center; background-blend-mode: overlay; background-color: rgba(13, 13, 13, 0.85);">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__bg-gradient"></div>
+    <div class="hero__bg-circle hero__bg-circle--1"></div>
+    <div class="hero__bg-circle hero__bg-circle--2"></div>
+    <div class="hero__bg-circle hero__bg-circle--3"></div>
+    
+    <div class="hero__content">
+      <div class="hero__eyebrow">Digital Agency — Est. 2020</div>
+      <h1 class="hero__heading">
+        We Build<br>
+        <span class="highlight gradient-text">Digital</span> <span class="accent-line">Experiences</span><br>
+        That Matter
+      </h1>
+      <p class="hero__subtext">From concept to launch, we craft custom websites, brands, and marketing strategies that help businesses grow and stand out.</p>
+      <div class="hero__actions">
+        <a href="start-project.html" class="btn btn--primary btn--lg btn-premium">Start a Project <i class="ph ph-arrow-right"></i></a>
+        <a href="portfolio.html" class="btn btn--secondary">View Our Work</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-indicator">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== CLIENTS MARQUEE ===== -->
+  <div class="clients-marquee">
+    <div class="marquee">
+      <div class="marquee__inner">
+        <span class="marquee__item">TechStart</span><span class="marquee__item">•</span>
+        <span class="marquee__item">NovaBrand</span><span class="marquee__item">•</span>
+        <span class="marquee__item">CloudPeak</span><span class="marquee__item">•</span>
+        <span class="marquee__item">UrbanEdge</span><span class="marquee__item">•</span>
+        <span class="marquee__item">DataStream</span><span class="marquee__item">•</span>
+        <span class="marquee__item">GreenLeaf Co</span><span class="marquee__item">•</span>
+        <span class="marquee__item">TechStart</span><span class="marquee__item">•</span>
+        <span class="marquee__item">NovaBrand</span><span class="marquee__item">•</span>
+        <span class="marquee__item">CloudPeak</span><span class="marquee__item">•</span>
+        <span class="marquee__item">UrbanEdge</span><span class="marquee__item">•</span>
+        <span class="marquee__item">DataStream</span><span class="marquee__item">•</span>
+        <span class="marquee__item">GreenLeaf Co</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FEATURED SERVICES (Large Cards) ===== -->
+  <section class="featured-services" style="padding: var(--space-5xl) 0; background: var(--color-dark);">
+    <div class="container">
+      <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
+        <div class="section-header__eyebrow" style="color: var(--color-green);">Featured Services</div>
+        <h2 class="section-header__heading" style="color: var(--color-white);">What We <span class="text-accent" style="color: var(--color-sage);">Excel At</span></h2>
+      </div>
+      <div class="featured-services__grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-xl);">
+        <div class="featured-service-card animate-on-scroll premium-card" style="position: relative; border-radius: var(--radius-xl); overflow: hidden; aspect-ratio: 4/5; cursor: pointer; background: transparent; border: none; padding: 0;">
+          <img src="assets/images/services/web-dev.jpg" alt="Web Development" style="width:100%;height:100%;object-fit:cover;transition:transform 0.6s ease;">
+          <div style="position:absolute;inset:0;background:linear-gradient(to top, rgba(13,13,13,0.95) 0%, rgba(13,13,13,0.4) 50%, transparent 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:var(--space-2xl);">
+            <div style="font-family:var(--font-eyebrow);font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--color-green);margin-bottom:var(--space-sm);">Most Popular</div>
+            <h3 style="font-family:var(--font-heading);font-size:1.8rem;font-weight:700;color:var(--color-white);margin-bottom:var(--space-sm);">Web Development</h3>
+            <p style="font-size:0.9rem;color:rgba(255,255,255,0.7);line-height:1.6;margin-bottom:var(--space-md);">Custom-coded websites with React, Next.js, and modern frameworks.</p>
+            <a href="service-single.html" style="font-family:var(--font-eyebrow);font-size:0.75rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-green);display:inline-flex;align-items:center;gap:var(--space-sm);">Learn More <i class="ph ph-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="featured-service-card animate-on-scroll premium-card" style="position: relative; border-radius: var(--radius-xl); overflow: hidden; aspect-ratio: 4/5; cursor: pointer; background: transparent; border: none; padding: 0;">
+          <img src="assets/images/services/ui-ux.jpg" alt="UI/UX Design" style="width:100%;height:100%;object-fit:cover;transition:transform 0.6s ease;">
+          <div style="position:absolute;inset:0;background:linear-gradient(to top, rgba(13,13,13,0.95) 0%, rgba(13,13,13,0.4) 50%, transparent 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:var(--space-2xl);">
+            <div style="font-family:var(--font-eyebrow);font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--color-green);margin-bottom:var(--space-sm);">Creative</div>
+            <h3 style="font-family:var(--font-heading);font-size:1.8rem;font-weight:700;color:var(--color-white);margin-bottom:var(--space-sm);">UI/UX Design</h3>
+            <p style="font-size:0.9rem;color:rgba(255,255,255,0.7);line-height:1.6;margin-bottom:var(--space-md);">User-centered interfaces that are beautiful and conversion-focused.</p>
+            <a href="service-single.html" style="font-family:var(--font-eyebrow);font-size:0.75rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-green);display:inline-flex;align-items:center;gap:var(--space-sm);">Learn More <i class="ph ph-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="featured-service-card animate-on-scroll premium-card" style="position: relative; border-radius: var(--radius-xl); overflow: hidden; aspect-ratio: 4/5; cursor: pointer; background: transparent; border: none; padding: 0;">
+          <img src="assets/images/services/shopify.jpg" alt="Shopify Development" style="width:100%;height:100%;object-fit:cover;transition:transform 0.6s ease;">
+          <div style="position:absolute;inset:0;background:linear-gradient(to top, rgba(13,13,13,0.95) 0%, rgba(13,13,13,0.4) 50%, transparent 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:var(--space-2xl);">
+            <div style="font-family:var(--font-eyebrow);font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--color-green);margin-bottom:var(--space-sm);">E-Commerce</div>
+            <h3 style="font-family:var(--font-heading);font-size:1.8rem;font-weight:700;color:var(--color-white);margin-bottom:var(--space-sm);">Shopify Development</h3>
+            <p style="font-size:0.9rem;color:rgba(255,255,255,0.7);line-height:1.6;margin-bottom:var(--space-md);">E-commerce stores that convert with custom themes and apps.</p>
+            <a href="service-single.html" style="font-family:var(--font-eyebrow);font-size:0.75rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-green);display:inline-flex;align-items:center;gap:var(--space-sm);">Learn More <i class="ph ph-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES OVERVIEW ===== -->
+  <section class="services-overview">
+    <div class="container">
+      <div class="section-header" style="text-align: center; max-width: 600px; margin: 0 auto 3rem;">
+        <div class="section-header__eyebrow">What We Do</div>
+        <h2 class="section-header__heading">Services That Drive <span class="text-accent">Growth</span></h2>
+        <p class="section-header__text" style="margin: 0 auto;">End-to-end digital solutions tailored to your business needs.</p>
+      </div>
+
+      <div class="services-grid stagger-grid">
+        <div class="service-card animate-on-scroll premium-card">
+          <div class="service-card__image-wrapper"><img src="assets/images/services/web-dev.jpg" alt="Web Development" class="service-card__image" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-md);"></div>
+          <div class="service-card__icon"><i class="ph ph-code"></i></div>
+          <h3 class="service-card__title">Web Development</h3>
+          <p class="service-card__desc">Custom-coded, high-performance websites built from scratch with modern technologies.</p>
+          <a href="service-single.html" class="service-card__link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <div class="service-card animate-on-scroll premium-card">
+          <div class="service-card__image-wrapper"><img src="assets/images/services/wordpress.jpg" alt="WordPress Development" class="service-card__image" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-md);"></div>
+          <div class="service-card__icon"><i class="ph ph-wordpress-logo"></i></div>
+          <h3 class="service-card__title">WordPress Development</h3>
+          <p class="service-card__desc">Custom themes, plugins, and optimized WordPress solutions for scalable content.</p>
+          <a href="service-single.html" class="service-card__link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <div class="service-card animate-on-scroll premium-card">
+          <div class="service-card__image-wrapper"><img src="assets/images/services/shopify.jpg" alt="Shopify Development" class="service-card__image" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-md);"></div>
+          <div class="service-card__icon"><i class="ph ph-shopping-bag"></i></div>
+          <h3 class="service-card__title">Shopify Development</h3>
+          <p class="service-card__desc">E-commerce stores that convert — custom themes, apps, and seamless checkout flows.</p>
+          <a href="service-single.html" class="service-card__link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <div class="service-card animate-on-scroll premium-card">
+          <div class="service-card__image-wrapper"><img src="assets/images/services/marketing.jpg" alt="Digital Marketing" class="service-card__image" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-md);"></div>
+          <div class="service-card__icon"><i class="ph ph-megaphone"></i></div>
+          <h3 class="service-card__title">Digital Marketing</h3>
+          <p class="service-card__desc">Data-driven campaigns across social, email, and paid channels to grow your audience.</p>
+          <a href="service-single.html" class="service-card__link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <div class="service-card animate-on-scroll premium-card">
+          <div class="service-card__image-wrapper"><img src="assets/images/services/seo.jpg" alt="SEO" class="service-card__image" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-md);"></div>
+          <div class="service-card__icon"><i class="ph ph-chart-line-up"></i></div>
+          <h3 class="service-card__title">SEO</h3>
+          <p class="service-card__desc">Rank higher, get found. Technical SEO, content strategy, and link building that delivers.</p>
+          <a href="service-single.html" class="service-card__link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <div class="service-card animate-on-scroll premium-card">
+          <div class="service-card__image-wrapper"><img src="assets/images/services/content-writing.jpg" alt="Content Writing" class="service-card__image" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-md);"></div>
+          <div class="service-card__icon"><i class="ph ph-pencil-line"></i></div>
+          <h3 class="service-card__title">Content Writing</h3>
+          <p class="service-card__desc">Compelling copy and content that tells your story and engages your audience.</p>
+          <a href="service-single.html" class="service-card__link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <div class="service-card animate-on-scroll premium-card">
+          <div class="service-card__image-wrapper"><img src="assets/images/services/ui-ux.jpg" alt="UI/UX Design" class="service-card__image" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-md);"></div>
+          <div class="service-card__icon"><i class="ph ph-layout"></i></div>
+          <h3 class="service-card__title">UI/UX Design</h3>
+          <p class="service-card__desc">User-centered interfaces that are beautiful, intuitive, and conversion-focused.</p>
+          <a href="service-single.html" class="service-card__link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <div class="service-card animate-on-scroll premium-card">
+          <div class="service-card__image-wrapper"><img src="assets/images/services/logo-design.jpg" alt="Logo Design" class="service-card__image" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-md);"></div>
+          <div class="service-card__icon"><i class="ph ph-pen-nib"></i></div>
+          <h3 class="service-card__title">Logo Design</h3>
+          <p class="service-card__desc">Memorable logos and brand identities that capture the essence of your business.</p>
+          <a href="service-single.html" class="service-card__link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <div class="service-card animate-on-scroll premium-card">
+          <div class="service-card__image-wrapper"><img src="assets/images/services/graphic-design.jpg" alt="Graphic Design" class="service-card__image" style="width:100%;height:140px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-md);"></div>
+          <div class="service-card__icon"><i class="ph ph-palette"></i></div>
+          <h3 class="service-card__title">Graphic Design</h3>
+          <p class="service-card__desc">Visual assets that communicate — social media graphics, print materials, and more.</p>
+          <a href="service-single.html" class="service-card__link">Learn More <i class="ph ph-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE ALIFY ===== -->
+  <section class="why-choose">
+    <div class="container">
+      <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
+        <div class="section-header__eyebrow" style="color: var(--color-green);">Why ALIFY</div>
+        <h2 class="section-header__heading" style="color: var(--color-white);">What Sets Us <span class="text-accent" style="color: var(--color-sage-light);">Apart</span></h2>
+      </div>
+      <div class="why-choose__grid stagger-grid">
+        <div class="usp-card animate-on-scroll">
+          <div class="usp-card__number">01</div>
+          <div class="usp-card__icon"><i class="ph ph-code"></i></div>
+          <h3 class="usp-card__title">Custom Code, Not Templates</h3>
+          <p class="usp-card__text">Every project is built from scratch — no cookie-cutter templates, no shortcuts. Pure custom code tailored to your exact needs.</p>
+        </div>
+        <div class="usp-card animate-on-scroll">
+          <div class="usp-card__number">02</div>
+          <div class="usp-card__icon"><i class="ph ph-rocket"></i></div>
+          <h3 class="usp-card__title">Fast Turnaround</h3>
+          <p class="usp-card__text">Agile workflow with clear milestones means your project moves fast without sacrificing quality. Most projects launch in 6-8 weeks.</p>
+        </div>
+        <div class="usp-card animate-on-scroll">
+          <div class="usp-card__number">03</div>
+          <div class="usp-card__icon"><i class="ph ph-headset"></i></div>
+          <h3 class="usp-card__title">Dedicated Support</h3>
+          <p class="usp-card__text">Post-launch, we're still here. Ongoing support, maintenance, and updates whenever you need us. We're your long-term partner.</p>
+        </div>
+        <div class="usp-card animate-on-scroll">
+          <div class="usp-card__number">04</div>
+          <div class="usp-card__icon"><i class="ph ph-currency-dollar"></i></div>
+          <h3 class="usp-card__title">Transparent Pricing</h3>
+          <p class="usp-card__text">No hidden costs, no surprises. Clear proposals with detailed breakdowns before we start. You always know what you're paying for.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED WORK ===== -->
+  <section class="featured-work">
+    <div class="container">
+      <div class="section-header" style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3rem;">
+        <div>
+          <div class="section-header__eyebrow">Our Work</div>
+          <h2 class="section-header__heading">Featured <span class="text-accent">Projects</span></h2>
+        </div>
+        <a href="portfolio.html" class="btn btn--outline">View All Work <i class="ph ph-arrow-right"></i></a>
+      </div>
+      <div class="portfolio-grid stagger-grid">
+        <div class="portfolio-card animate-on-scroll" data-title="TechStart Platform" data-category="Web Development" data-result="+180% user engagement" data-img="assets/images/portfolio/saas-dashboard.jpg">
+          <img src="assets/images/portfolio/saas-dashboard.jpg" alt="TechStart SaaS Platform" class="portfolio-card__image">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category">Web Development</span>
+            <h3 class="portfolio-card__title">TechStart Platform</h3>
+            <p class="portfolio-card__result">+180% increase in user engagement</p>
+          </div>
+          <div class="portfolio-card__view-btn"><i class="ph ph-arrow-up-right"></i></div>
+        </div>
+        <div class="portfolio-card animate-on-scroll" data-title="GreenLeaf E-Commerce" data-category="Shopify" data-result="3x revenue growth" data-img="assets/images/portfolio/ecommerce-clean.jpg">
+          <img src="assets/images/portfolio/ecommerce-clean.jpg" alt="GreenLeaf E-Commerce" class="portfolio-card__image">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category">Shopify</span>
+            <h3 class="portfolio-card__title">GreenLeaf E-Commerce</h3>
+            <p class="portfolio-card__result">3x revenue growth in 6 months</p>
+          </div>
+          <div class="portfolio-card__view-btn"><i class="ph ph-arrow-up-right"></i></div>
+        </div>
+        <div class="portfolio-card animate-on-scroll" data-title="NovaBrand Identity" data-category="Branding + UI/UX" data-result="Complete brand overhaul" data-img="assets/images/portfolio/brand-identity.jpg">
+          <img src="assets/images/portfolio/brand-identity.jpg" alt="NovaBrand Identity" class="portfolio-card__image">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category">Branding + UI/UX</span>
+            <h3 class="portfolio-card__title">NovaBrand Identity</h3>
+            <p class="portfolio-card__result">Complete brand overhaul + web presence</p>
+          </div>
+          <div class="portfolio-card__view-btn"><i class="ph ph-arrow-up-right"></i></div>
+        </div>
+        <div class="portfolio-card animate-on-scroll" data-title="CloudPeak SaaS" data-category="SEO + Marketing" data-result="Page 1 in 90 days" data-img="assets/images/portfolio/analytics-dark.jpg">
+          <img src="assets/images/portfolio/analytics-dark.jpg" alt="CloudPeak SaaS" class="portfolio-card__image">
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category">SEO + Marketing</span>
+            <h3 class="portfolio-card__title">CloudPeak SaaS</h3>
+            <p class="portfolio-card__result">Page 1 rankings in 90 days</p>
+          </div>
+          <div class="portfolio-card__view-btn"><i class="ph ph-arrow-up-right"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Quick View Popup -->
+  <div id="portfolio-quickview" class="portfolio-quickview-overlay">
+    <div class="portfolio-quickview">
+      <button class="portfolio-quickview__close" id="quickview-close"><i class="ph ph-x"></i></button>
+      <div class="portfolio-quickview__image">
+        <img id="quickview-img" src="" alt="">
+      </div>
+      <div class="portfolio-quickview__content">
+        <div class="portfolio-quickview__category" id="quickview-category"></div>
+        <h3 class="portfolio-quickview__title" id="quickview-title"></h3>
+        <p class="portfolio-quickview__text">A brief overview of this project, the challenges we faced, and the results we achieved for the client.</p>
+        <div class="portfolio-quickview__result" id="quickview-result"><i class="ph ph-trend-up"></i> <span></span></div>
+        <br>
+        <a href="portfolio-single.html" class="btn btn--dark">View Full Case Study <i class="ph ph-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PROCESS SNAPSHOT ===== -->
+  <section class="process-snapshot">
+    <div class="container">
+      <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
+        <div class="section-header__eyebrow">How We Work</div>
+        <h2 class="section-header__heading">Our <span class="text-accent">Process</span></h2>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step animate-on-scroll"><div class="process-step__dot"></div><div class="process-step__number">Step 01</div><h3 class="process-step__title">Discover</h3><p class="process-step__desc">Understanding your goals, audience, and vision</p></div>
+        <div class="process-step animate-on-scroll"><div class="process-step__dot"></div><div class="process-step__number">Step 02</div><h3 class="process-step__title">Design</h3><p class="process-step__desc">Wireframes, mockups, and UI prototypes</p></div>
+        <div class="process-step animate-on-scroll"><div class="process-step__dot"></div><div class="process-step__number">Step 03</div><h3 class="process-step__title">Develop</h3><p class="process-step__desc">Clean code, responsive builds, testing</p></div>
+        <div class="process-step animate-on-scroll"><div class="process-step__dot"></div><div class="process-step__number">Step 04</div><h3 class="process-step__title">Launch</h3><p class="process-step__desc">Deployment, QA, and go-live</p></div>
+        <div class="process-step animate-on-scroll"><div class="process-step__dot"></div><div class="process-step__number">Step 05</div><h3 class="process-step__title">Support</h3><p class="process-step__desc">Ongoing maintenance and optimization</p></div>
+      </div>
+      <div style="text-align: center; margin-top: 2rem;">
+        <a href="process.html" class="btn btn--ghost">See Full Process <span class="btn-arrow"><i class="ph ph-arrow-right"></i></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS / COUNTERS ===== -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid stagger-grid">
+        <div class="stat-item animate-on-scroll">
+          <div class="stat-item__number" data-target="120" data-suffix="+">0</div>
+          <div class="stat-item__label">Projects Completed</div>
+        </div>
+        <div class="stat-item animate-on-scroll">
+          <div class="stat-item__number" data-target="85" data-suffix="+">0</div>
+          <div class="stat-item__label">Clients Served</div>
+        </div>
+        <div class="stat-item animate-on-scroll">
+          <div class="stat-item__number" data-target="5" data-suffix="+">0</div>
+          <div class="stat-item__label">Years Experience</div>
+        </div>
+        <div class="stat-item animate-on-scroll">
+          <div class="stat-item__number" data-target="98" data-suffix="%">0</div>
+          <div class="stat-item__label">Client Satisfaction</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
+        <div class="section-header__eyebrow">Client Love</div>
+        <h2 class="section-header__heading">What Our Clients <span class="text-accent">Say</span></h2>
+      </div>
+      <div class="testimonials-slider" id="testimonials-slider">
+        <div class="testimonials-track" id="testimonials-track">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+            <p class="testimonial-card__quote">"ALIFY transformed our online presence completely. The team understood our vision and delivered a website that exceeded all expectations. Conversions up 200%."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background: linear-gradient(135deg, #384166, #639D75); color: #fff;">SK</div>
+              <div><div class="testimonial-card__name">Sarah Kim</div><div class="testimonial-card__role">CEO, TechStart</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+            <p class="testimonial-card__quote">"Working with ALIFY was a game-changer. Their Shopify store development doubled our online revenue within 3 months. Professional and incredibly responsive."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background: linear-gradient(135deg, #0B735F, #0CDC2A); color: #fff;">MR</div>
+              <div><div class="testimonial-card__name">Marcus Rivera</div><div class="testimonial-card__role">Founder, GreenLeaf Co</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+            <p class="testimonial-card__quote">"The SEO strategy ALIFY crafted brought us to page 1 of Google in just 90 days. Data-driven approach and transparent reporting made all the difference."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background: linear-gradient(135deg, #E3DBA9, #639D75); color: #0D0D0D;">JP</div>
+              <div><div class="testimonial-card__name">James Park</div><div class="testimonial-card__role">CMO, CloudPeak</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+            <p class="testimonial-card__quote">"ALIFY's design team is exceptional. They created a brand identity that perfectly captures who we are. Every detail was thoughtfully crafted."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background: linear-gradient(135deg, #384166, #E3DBA9); color: #fff;">LT</div>
+              <div><div class="testimonial-card__name">Lisa Thompson</div><div class="testimonial-card__role">Director, UrbanEdge</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+            <p class="testimonial-card__quote">"From day one, ALIFY felt like an extension of our team. Their WordPress site is fast, beautiful, and incredibly easy to manage. Highly recommend!"</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background: linear-gradient(135deg, #639D75, #384166); color: #fff;">DA</div>
+              <div><div class="testimonial-card__name">David Anderson</div><div class="testimonial-card__role">Founder, DataStream</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+            <p class="testimonial-card__quote">"The content writing team at ALIFY truly understands our brand voice. Every blog post and page copy they've written drives real engagement and leads."</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background: linear-gradient(135deg, #0B735F, #639D75); color: #fff;">RN</div>
+              <div><div class="testimonial-card__name">Rachel Nguyen</div><div class="testimonial-card__role">Marketing Manager, FitPro</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials-nav">
+          <button class="testimonials-nav__btn testimonials-nav__btn--prev" aria-label="Previous"><i class="ph ph-arrow-left"></i></button>
+          <div class="testimonials-dots" id="testimonials-dots"></div>
+          <button class="testimonials-nav__btn testimonials-nav__btn--next" aria-label="Next"><i class="ph ph-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEAM SLIDER ===== -->
+  <section class="team-preview">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 2.5rem;">
+        <div class="eyebrow" style="margin-bottom: 0.5rem;">The Team</div>
+        <h3 class="heading-sm">Meet the people behind ALIFY</h3>
+      </div>
+      <div class="team-slider-wrapper">
+        <div class="team-slider-track" id="team-slider-track">
+          <div class="team-slider-card">
+            <div class="team-slider-card__photo">
+              <img src="assets/images/team-ali.jpg" alt="Ali Hassan">
+              <div class="team-slider-card__social">
+                <a href="#" class="team-slider-card__social-link"><i class="ph ph-linkedin-logo"></i></a>
+                <a href="#" class="team-slider-card__social-link"><i class="ph ph-twitter-logo"></i></a>
+              </div>
+            </div>
+            <h3 class="team-slider-card__name">Ali Hassan</h3>
+            <p class="team-slider-card__role">Founder & Lead Developer</p>
+          </div>
+          <div class="team-slider-card">
+            <div class="team-slider-card__photo">
+              <img src="assets/images/team-sara.jpg" alt="Sara Khan">
+              <div class="team-slider-card__social">
+                <a href="#" class="team-slider-card__social-link"><i class="ph ph-linkedin-logo"></i></a>
+                <a href="#" class="team-slider-card__social-link"><i class="ph ph-dribbble-logo"></i></a>
+              </div>
+            </div>
+            <h3 class="team-slider-card__name">Sara Khan</h3>
+            <p class="team-slider-card__role">UI/UX Design Lead</p>
+          </div>
+          <div class="team-slider-card">
+            <div class="team-slider-card__photo">
+              <img src="assets/images/team-omar.jpg" alt="Omar Ahmed">
+              <div class="team-slider-card__social">
+                <a href="#" class="team-slider-card__social-link"><i class="ph ph-linkedin-logo"></i></a>
+                <a href="#" class="team-slider-card__social-link"><i class="ph ph-twitter-logo"></i></a>
+              </div>
+            </div>
+            <h3 class="team-slider-card__name">Omar Ahmed</h3>
+            <p class="team-slider-card__role">Marketing Director</p>
+          </div>
+          <div class="team-slider-card">
+            <div class="team-slider-card__photo">
+              <img src="assets/images/team-fatima.jpg" alt="Fatima Malik">
+              <div class="team-slider-card__social">
+                <a href="#" class="team-slider-card__social-link"><i class="ph ph-linkedin-logo"></i></a>
+              </div>
+            </div>
+            <h3 class="team-slider-card__name">Fatima Malik</h3>
+            <p class="team-slider-card__role">Content Strategist</p>
+          </div>
+          <div class="team-slider-card">
+            <div class="team-slider-card__photo">
+              <img src="assets/images/team-zain.jpg" alt="Zain Raza">
+              <div class="team-slider-card__social">
+                <a href="#" class="team-slider-card__social-link"><i class="ph ph-linkedin-logo"></i></a>
+              </div>
+            </div>
+            <h3 class="team-slider-card__name">Zain Raza</h3>
+            <p class="team-slider-card__role">SEO Specialist</p>
+          </div>
+        </div>
+      </div>
+      <div class="team-slider-nav">
+        <button class="team-slider-nav__btn team-slider-nav__btn--prev" aria-label="Previous"><i class="ph ph-arrow-left"></i></button>
+        <div class="team-slider-dots" id="team-slider-dots"></div>
+        <button class="team-slider-nav__btn team-slider-nav__btn--next" aria-label="Next"><i class="ph ph-arrow-right"></i></button>
+      </div>
+      <div style="text-align: center; margin-top: 2rem;">
+        <a href="about.html" class="btn btn--ghost">Meet the Full Team <span class="btn-arrow"><i class="ph ph-arrow-right"></i></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BLOG PREVIEW ===== -->
+  <section class="blog-preview">
+    <div class="container">
+      <div class="section-header" style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3rem;">
+        <div>
+          <div class="section-header__eyebrow">Insights</div>
+          <h2 class="section-header__heading">Latest from Our <span class="text-accent">Blog</span></h2>
+        </div>
+        <a href="blog.html" class="btn btn--outline">All Articles <i class="ph ph-arrow-right"></i></a>
+      </div>
+      <div class="blog-grid stagger-grid">
+        <a href="blog-single.html" class="blog-card animate-on-scroll">
+          <div class="blog-card__image"><img src="assets/images/blog/coding-dark.jpg" alt="Custom Code"></div>
+          <div class="blog-card__content">
+            <div class="blog-card__category">Web Development</div>
+            <h3 class="blog-card__title">Why Custom Code Beats Templates Every Time</h3>
+            <p class="blog-card__excerpt">Templates are tempting but custom code gives you performance, flexibility, and scalability.</p>
+            <div class="blog-card__meta"><span>Dec 15, 2025</span><span>•</span><span>5 min read</span></div>
+          </div>
+        </a>
+        <a href="blog-single.html" class="blog-card animate-on-scroll">
+          <div class="blog-card__image"><img src="assets/images/blog/seo-strategy.jpg" alt="SEO"></div>
+          <div class="blog-card__content">
+            <div class="blog-card__category">SEO</div>
+            <h3 class="blog-card__title">10 SEO Strategies That Actually Work in 2026</h3>
+            <p class="blog-card__excerpt">Forget outdated tactics. Here are the proven strategies to rank on page 1.</p>
+            <div class="blog-card__meta"><span>Dec 08, 2025</span><span>•</span><span>8 min read</span></div>
+          </div>
+        </a>
+        <a href="blog-single.html" class="blog-card animate-on-scroll">
+          <div class="blog-card__image"><img src="assets/images/blog/color-psychology.jpg" alt="Color"></div>
+          <div class="blog-card__content">
+            <div class="blog-card__category">Design</div>
+            <h3 class="blog-card__title">The Psychology of Color in Web Design</h3>
+            <p class="blog-card__excerpt">How the right color palette can influence user behavior and boost conversions.</p>
+            <div class="blog-card__meta"><span>Nov 28, 2025</span><span>•</span><span>6 min read</span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-banner__inner">
+        <h2 class="cta-banner__heading">Ready to Start Your <span class="text-accent">Project?</span></h2>
+        <p class="cta-banner__text">Let's build something amazing together. Get in touch and we'll get back to you within 24 hours.</p>
+        <a href="start-project.html" class="btn btn--primary btn--lg btn-premium">Start a Project <i class="ph ph-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PREMIUM FOOTER ===== -->
+  <footer class="footer-premium">
+    <div class="container">
+      <div class="footer-premium__grid">
+        <div class="footer-premium__brand">
+          <div class="footer-premium__logo">ALIF<span>Y</span></div>
+          <p class="footer-premium__desc">A full-service digital agency crafting custom websites, brands, and marketing strategies that drive real business growth.</p>
+          <div class="footer-premium__social">
+            <a href="#" class="footer-premium__social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#" class="footer-premium__social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+            <a href="#" class="footer-premium__social-link" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+            <a href="#" class="footer-premium__social-link" aria-label="Dribbble"><i class="ph ph-dribbble-logo"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-premium__heading">Services</h4>
+          <div class="footer-premium__links">
+            <a href="service-single.html" class="footer-premium__link">Web Development</a>
+            <a href="service-single.html" class="footer-premium__link">WordPress</a>
+            <a href="service-single.html" class="footer-premium__link">Shopify</a>
+            <a href="service-single.html" class="footer-premium__link">Digital Marketing</a>
+            <a href="service-single.html" class="footer-premium__link">SEO</a>
+            <a href="service-single.html" class="footer-premium__link">UI/UX Design</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-premium__heading">Company</h4>
+          <div class="footer-premium__links">
+            <a href="about.html" class="footer-premium__link">About Us</a>
+            <a href="portfolio.html" class="footer-premium__link">Our Work</a>
+            <a href="process.html" class="footer-premium__link">Process</a>
+            <a href="pricing.html" class="footer-premium__link">Pricing</a>
+            <a href="blog.html" class="footer-premium__link">Blog</a>
+            <a href="careers.html" class="footer-premium__link">Careers</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-premium__newsletter">
+            <h4 class="footer-premium__newsletter-title">Stay Updated</h4>
+            <p class="footer-premium__newsletter-text">Get the latest insights and updates delivered to your inbox.</p>
+            <form class="footer-premium__form newsletter-form">
+              <input type="email" name="email" class="footer-premium__input" placeholder="Your email" required>
+              <button type="submit" class="footer-premium__btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="footer-premium__bottom">
+        <p class="footer-premium__copyright">© 2026 ALIFY. All rights reserved.</p>
+        <div class="footer-premium__bottom-links">
+          <a href="privacy.html" class="footer-premium__bottom-link">Privacy Policy</a>
+          <a href="privacy.html" class="footer-premium__bottom-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating CTA -->
+  <div class="floating-cta">
+    <button class="floating-cta__btn" title="Get a Free Quote"><i class="ph ph-chat-circle"></i></button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/premium.js"></script>
+  <script src="gsap/animations.js"></script>
+</body>
+</html>

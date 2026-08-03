@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog / Insights — ALIFY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/blog.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/premium.css">
+</head>
+<body>
+  <div class="loader"><div class="loader__text">ALIF<span>Y</span></div><div class="loader__bar"><div class="loader__bar-fill"></div></div></div>
+  <div class="scroll-progress"></div>
+  <div class="custom-cursor"></div>
+
+  <header class="header"><div class="header__inner"><a href="index.html" class="header__logo">ALIF<span>Y</span></a><nav class="header__nav"><ul class="header__nav-list"><li><a href="index.html" class="header__nav-link">Home</a></li><li><a href="about.html" class="header__nav-link">About</a></li><li><a href="services.html" class="header__nav-link">Services</a></li><li><a href="portfolio.html" class="header__nav-link">Work</a></li><li><a href="blog.html" class="header__nav-link active">Blog</a></li><li><a href="pricing.html" class="header__nav-link">Pricing</a></li><li><a href="contact.html" class="header__nav-link">Contact</a></li></ul><a href="start-project.html" class="header__cta btn-premium">Start a Project</a></nav><button class="header__menu-toggle" id="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></div></div></header>
+    <!-- ===== PREMIUM MOBILE MENU ===== -->
+  <nav class="mobile-nav-premium" id="mobile-nav">
+    <ul class="mobile-nav-premium__list">
+      <li class="mobile-nav-premium__item"><a href="index.html" class="mobile-nav-premium__link">Home</a></li>
+      <li class="mobile-nav-premium__item"><a href="about.html" class="mobile-nav-premium__link">About</a></li>
+      <li class="mobile-nav-premium__item"><a href="services.html" class="mobile-nav-premium__link">Services</a></li>
+      <li class="mobile-nav-premium__item"><a href="portfolio.html" class="mobile-nav-premium__link">Work</a></li>
+      <li class="mobile-nav-premium__item"><a href="blog.html" class="mobile-nav-premium__link">Blog</a></li>
+      <li class="mobile-nav-premium__item"><a href="pricing.html" class="mobile-nav-premium__link">Pricing</a></li>
+      <li class="mobile-nav-premium__item"><a href="contact.html" class="mobile-nav-premium__link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav-premium__cta">
+      <a href="start-project.html" class="btn btn--primary btn--lg btn-premium">Start a Project <i class="ph ph-arrow-right"></i></a>
+    </div>
+    <div class="mobile-nav-premium__social">
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="Dribbble"><i class="ph ph-dribbble-logo"></i></a>
+    </div>
+  </nav>
+
+
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__eyebrow eyebrow">Insights & Blog</div>
+      <h1 class="page-hero__heading">Latest <span class="text-accent" style="color: var(--color-sage);">Thinking</span></h1>
+      <p class="page-hero__text">Expert insights on web development, design, SEO, and digital marketing to help your business grow.</p>
+    </div>
+  </section>
+
+  <!-- Blog Archive -->
+  <section class="blog-archive">
+    <div class="container">
+      <div class="blog-layout">
+        <div>
+          <div class="blog-category-filter">
+            <button class="blog-category-btn active">All</button>
+            <button class="blog-category-btn tab-btn">Web Development</button>
+            <button class="blog-category-btn tab-btn">Design</button>
+            <button class="blog-category-btn tab-btn">SEO</button>
+            <button class="blog-category-btn tab-btn">Marketing</button>
+            <button class="blog-category-btn tab-btn">Business</button>
+          </div>
+
+          <div class="blog-list stagger-grid">
+            <a href="blog-single.html" class="blog-list-card animate-on-scroll">
+              <div class="blog-list-card__image"><img src="assets/images/blog/coding-dark.jpg" alt="Custom Code" style="width:100%;height:100%;object-fit:cover;"></div>
+              <div class="blog-list-card__content">
+                <div class="blog-list-card__meta-top"><span class="blog-list-card__category">Web Development</span><span class="blog-list-card__date">Dec 15, 2025</span></div>
+                <h3 class="blog-list-card__title">Why Custom Code Beats Templates Every Time</h3>
+                <p class="blog-list-card__excerpt">Templates are tempting but custom code gives you performance, flexibility, and scalability that no pre-built theme can match.</p>
+                <div class="blog-list-card__footer">
+                  <div class="blog-list-card__author"><div class="blog-list-card__author-avatar">AH</div> Ali Hassan</div>
+                  <span class="blog-list-card__read-time">5 min read</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="blog-single.html" class="blog-list-card animate-on-scroll">
+              <div class="blog-list-card__image"><img src="assets/images/blog/seo-strategy.jpg" alt="SEO Strategies" style="width:100%;height:100%;object-fit:cover;"></div>
+              <div class="blog-list-card__content">
+                <div class="blog-list-card__meta-top"><span class="blog-list-card__category">SEO</span><span class="blog-list-card__date">Dec 08, 2025</span></div>
+                <h3 class="blog-list-card__title">10 SEO Strategies That Actually Work in 2026</h3>
+                <p class="blog-list-card__excerpt">Forget outdated tactics. Here are the proven SEO strategies we're using to rank clients on page 1 right now.</p>
+                <div class="blog-list-card__footer">
+                  <div class="blog-list-card__author"><div class="blog-list-card__author-avatar">ZR</div> Zain Raza</div>
+                  <span class="blog-list-card__read-time">8 min read</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="blog-single.html" class="blog-list-card animate-on-scroll">
+              <div class="blog-list-card__image"><img src="assets/images/blog/color-psychology.jpg" alt="Color Psychology" style="width:100%;height:100%;object-fit:cover;"></div>
+              <div class="blog-list-card__content">
+                <div class="blog-list-card__meta-top"><span class="blog-list-card__category">Design</span><span class="blog-list-card__date">Nov 28, 2025</span></div>
+                <h3 class="blog-list-card__title">The Psychology of Color in Web Design</h3>
+                <p class="blog-list-card__excerpt">How the right color palette can influence user behavior, boost conversions, and create memorable brand experiences.</p>
+                <div class="blog-list-card__footer">
+                  <div class="blog-list-card__author"><div class="blog-list-card__author-avatar">SK</div> Sara Khan</div>
+                  <span class="blog-list-card__read-time">6 min read</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="blog-single.html" class="blog-list-card animate-on-scroll">
+              <div class="blog-list-card__image"><img src="assets/images/blog/coding-ide.jpg" alt="Content Marketing" style="width:100%;height:100%;object-fit:cover;"></div>
+              <div class="blog-list-card__content">
+                <div class="blog-list-card__meta-top"><span class="blog-list-card__category">Marketing</span><span class="blog-list-card__date">Nov 20, 2025</span></div>
+                <h3 class="blog-list-card__title">Building a Content Marketing Strategy from Scratch</h3>
+                <p class="blog-list-card__excerpt">A step-by-step guide to creating a content marketing plan that drives traffic, builds authority, and generates leads.</p>
+                <div class="blog-list-card__footer">
+                  <div class="blog-list-card__author"><div class="blog-list-card__author-avatar">FM</div> Fatima Malik</div>
+                  <span class="blog-list-card__read-time">10 min read</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="blog-single.html" class="blog-list-card animate-on-scroll">
+              <div class="blog-list-card__image"><img src="assets/images/blog/coding-php.jpg" alt="GSAP vs Framer Motion" style="width:100%;height:100%;object-fit:cover;"></div>
+              <div class="blog-list-card__content">
+                <div class="blog-list-card__meta-top"><span class="blog-list-card__category">Web Development</span><span class="blog-list-card__date">Nov 12, 2025</span></div>
+                <h3 class="blog-list-card__title">GSAP vs Framer Motion: Which Animation Library Wins?</h3>
+                <p class="blog-list-card__excerpt">We compare the two most popular animation libraries for modern web development and help you choose.</p>
+                <div class="blog-list-card__footer">
+                  <div class="blog-list-card__author"><div class="blog-list-card__author-avatar">AH</div> Ali Hassan</div>
+                  <span class="blog-list-card__read-time">7 min read</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="blog-single.html" class="blog-list-card animate-on-scroll">
+              <div class="blog-list-card__image"><img src="assets/images/blog/developer-desk.jpg" alt="Choosing Agency" style="width:100%;height:100%;object-fit:cover;"></div>
+              <div class="blog-list-card__content">
+                <div class="blog-list-card__meta-top"><span class="blog-list-card__category">Business</span><span class="blog-list-card__date">Nov 05, 2025</span></div>
+                <h3 class="blog-list-card__title">How to Choose the Right Digital Agency for Your Business</h3>
+                <p class="blog-list-card__excerpt">A comprehensive guide to evaluating agencies — what to look for, what to avoid, and questions to ask.</p>
+                <div class="blog-list-card__footer">
+                  <div class="blog-list-card__author"><div class="blog-list-card__author-avatar">OA</div> Omar Ahmed</div>
+                  <span class="blog-list-card__read-time">6 min read</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="blog-sidebar">
+          <div class="sidebar-widget">
+            <h4 class="sidebar-widget__title">Categories</h4>
+            <div class="sidebar-categories__list">
+              <div class="sidebar-category"><span>Web Development</span><span class="sidebar-category__count">12</span></div>
+              <div class="sidebar-category"><span>Design</span><span class="sidebar-category__count">8</span></div>
+              <div class="sidebar-category"><span>SEO</span><span class="sidebar-category__count">6</span></div>
+              <div class="sidebar-category"><span>Marketing</span><span class="sidebar-category__count">9</span></div>
+              <div class="sidebar-category"><span>Business</span><span class="sidebar-category__count">5</span></div>
+            </div>
+          </div>
+
+          <div class="sidebar-widget">
+            <h4 class="sidebar-widget__title">Popular Posts</h4>
+            <a href="blog-single.html" class="popular-post">
+              <div class="popular-post__thumb" style="background: linear-gradient(135deg, #384166, #639D75);"></div>
+              <div><div class="popular-post__title">Why Custom Code Beats Templates</div><div class="popular-post__date">Dec 15, 2025</div></div>
+            </a>
+            <a href="blog-single.html" class="popular-post">
+              <div class="popular-post__thumb" style="background: linear-gradient(135deg, #0B735F, #0CDC2A);"></div>
+              <div><div class="popular-post__title">10 SEO Strategies for 2026</div><div class="popular-post__date">Dec 08, 2025</div></div>
+            </a>
+            <a href="blog-single.html" class="popular-post">
+              <div class="popular-post__thumb" style="background: linear-gradient(135deg, #E3DBA9, #639D75);"></div>
+              <div><div class="popular-post__title">Psychology of Color in Design</div><div class="popular-post__date">Nov 28, 2025</div></div>
+            </a>
+          </div>
+
+          <div class="sidebar-widget sidebar-newsletter">
+            <h4 class="sidebar-widget__title">Newsletter</h4>
+            <p class="sidebar-newsletter__text">Get weekly insights delivered to your inbox.</p>
+            <form class="newsletter-form">
+              <input type="email" name="email" class="sidebar-newsletter__input" placeholder="Your email" required>
+              <button type="submit" class="sidebar-newsletter__btn">Subscribe</button>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container"><div class="cta-banner__inner"><h2 class="cta-banner__heading">Have a Project in <span class="text-accent">Mind?</span></h2><a href="start-project.html" class="btn btn--primary btn--lg">Let's Talk <i class="ph ph-arrow-right"></i></a></div></div>
+  </section>
+
+    <!-- ===== PREMIUM FOOTER ===== -->
+  <footer class="footer-premium">
+    <div class="container">
+      <div class="footer-premium__grid">
+        <div class="footer-premium__brand">
+          <div class="footer-premium__logo">ALIF<span>Y</span></div>
+          <p class="footer-premium__desc">A full-service digital agency crafting custom websites, brands, and marketing strategies that drive real business growth.</p>
+          <div class="footer-premium__social">
+            <a href="#" class="footer-premium__social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#" class="footer-premium__social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+            <a href="#" class="footer-premium__social-link" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+            <a href="#" class="footer-premium__social-link" aria-label="Dribbble"><i class="ph ph-dribbble-logo"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-premium__heading">Services</h4>
+          <div class="footer-premium__links">
+            <a href="service-single.html" class="footer-premium__link">Web Development</a>
+            <a href="service-single.html" class="footer-premium__link">WordPress</a>
+            <a href="service-single.html" class="footer-premium__link">Shopify</a>
+            <a href="service-single.html" class="footer-premium__link">Digital Marketing</a>
+            <a href="service-single.html" class="footer-premium__link">SEO</a>
+            <a href="service-single.html" class="footer-premium__link">UI/UX Design</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-premium__heading">Company</h4>
+          <div class="footer-premium__links">
+            <a href="about.html" class="footer-premium__link">About Us</a>
+            <a href="portfolio.html" class="footer-premium__link">Our Work</a>
+            <a href="process.html" class="footer-premium__link">Process</a>
+            <a href="pricing.html" class="footer-premium__link">Pricing</a>
+            <a href="blog.html" class="footer-premium__link">Blog</a>
+            <a href="careers.html" class="footer-premium__link">Careers</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-premium__newsletter">
+            <h4 class="footer-premium__newsletter-title">Stay Updated</h4>
+            <p class="footer-premium__newsletter-text">Get the latest insights and updates delivered to your inbox.</p>
+            <form class="footer-premium__form newsletter-form">
+              <input type="email" name="email" class="footer-premium__input" placeholder="Your email" required>
+              <button type="submit" class="footer-premium__btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="footer-premium__bottom">
+        <p class="footer-premium__copyright">© 2026 ALIFY. All rights reserved.</p>
+        <div class="footer-premium__bottom-links">
+          <a href="privacy.html" class="footer-premium__bottom-link">Privacy Policy</a>
+          <a href="privacy.html" class="footer-premium__bottom-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-cta"><button class="floating-cta__btn"><i class="ph ph-chat-circle"></i></button></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/premium.js"></script><script src="js/forms.js"></script>
+  <script src="gsap/animations.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+/* ============================================
+   ALIFY - Process Page Styles (Fixed)
+   ============================================ */
+
+.process-main {
+  background: var(--color-off-white);
+  padding: var(--space-5xl) 0;
+}
+
+.process-full-timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.process-full-timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--color-green), var(--color-teal), var(--color-sage), var(--color-sand));
+  transform: translateX(-50%);
+  opacity: 0.3;
+}
+
+.process-full-step {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3xl);
+  margin-bottom: var(--space-3xl);
+  position: relative;
+}
+
+.process-full-step:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.process-full-step__content {
+  flex: 1;
+  background: var(--color-white);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-gray-200);
+  transition: all var(--transition-base);
+}
+
+.process-full-step__content:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+  border-color: rgba(12, 220, 42, 0.15);
+}
+
+.process-full-step__dot {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 18px;
+  height: 18px;
+  background: var(--color-green);
+  border-radius: 50%;
+  border: 4px solid var(--color-off-white);
+  z-index: 2;
+  box-shadow: 0 0 0 2px rgba(12, 220, 42, 0.2);
+}
+
+.process-full-step__number {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--color-green);
+  opacity: 0.15;
+  line-height: 1;
+  margin-bottom: var(--space-sm);
+  letter-spacing: -0.03em;
+}
+
+.process-full-step__icon {
+  font-size: 1.8rem;
+  color: var(--color-teal);
+  margin-bottom: var(--space-md);
+}
+
+.process-full-step__title {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+  color: var(--color-dark);
+}
+
+.process-full-step__text {
+  font-size: 0.88rem;
+  color: var(--color-gray-500);
+  line-height: 1.7;
+}
+
+.process-full-step__duration {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-family: var(--font-eyebrow);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-teal);
+  margin-top: var(--space-md);
+  padding: 5px 12px;
+  background: rgba(11, 115, 95, 0.06);
+  border-radius: var(--radius-full);
+}
+
+/* ---------- Process Tools Section ---------- */
+.process-tools {
+  background: var(--color-dark);
+  padding: var(--space-5xl) 0;
+}
+
+.process-tools__grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--space-md);
+  text-align: center;
+}
+
+.process-tool-item {
+  padding: var(--space-lg);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+}
+
+.process-tool-item:hover {
+  border-color: rgba(12, 220, 42, 0.2);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.process-tool-item__icon {
+  font-size: 1.6rem;
+  color: var(--color-green);
+  margin-bottom: var(--space-sm);
+}
+
+.process-tool-item__name {
+  font-family: var(--font-eyebrow);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* ---------- Process FAQ ---------- */
+.process-faq {
+  background: var(--color-off-white);
+  padding: var(--space-5xl) 0;
+}
+
+.process-faq__wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ---------- Responsive Process ---------- */
+@media (max-width: 768px) {
+  .process-full-timeline::before {
+    left: 18px;
+  }
+
+  .process-full-step,
+  .process-full-step:nth-child(even) {
+    flex-direction: column;
+    padding-left: 48px;
+  }
+
+  .process-full-step__dot {
+    left: 18px;
+    transform: translateX(-50%);
+  }
+
+  .process-tools__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

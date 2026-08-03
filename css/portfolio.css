@@ -1,0 +1,367 @@
+/* ============================================
+   ALIFY - Portfolio / Work Page Styles (Fixed)
+   ============================================ */
+
+.portfolio-archive {
+  background: var(--color-off-white);
+  padding: var(--space-5xl) 0;
+}
+
+/* Filter Bar */
+.portfolio-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-3xl);
+  justify-content: center;
+}
+
+.filter-btn {
+  font-family: var(--font-eyebrow);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-full);
+  color: var(--color-gray-600);
+  background: var(--color-white);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.filter-btn:hover {
+  border-color: var(--color-dark);
+  color: var(--color-dark);
+}
+
+.filter-btn.active {
+  background: var(--color-dark);
+  color: var(--color-white);
+  border-color: var(--color-dark);
+}
+
+/* Projects Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+.project-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 4/3;
+  background: var(--color-dark);
+  cursor: pointer;
+  transition: transform var(--transition-base);
+}
+
+.project-card--featured {
+  grid-column: span 2;
+  grid-row: span 2;
+  aspect-ratio: auto;
+}
+
+.project-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.project-card:hover .project-card__image {
+  transform: scale(1.08);
+}
+
+.project-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(13,13,13,0.95) 0%, rgba(13,13,13,0.3) 50%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: var(--space-2xl);
+  transition: opacity var(--transition-base);
+}
+
+.project-card__category-tag {
+  font-family: var(--font-eyebrow);
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-green);
+  margin-bottom: var(--space-sm);
+}
+
+.project-card__title {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--color-white);
+  margin-bottom: var(--space-xs);
+}
+
+.project-card__client {
+  font-size: 0.83rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.project-card__result {
+  font-family: var(--font-eyebrow);
+  font-size: 0.72rem;
+  color: var(--color-green);
+  margin-top: var(--space-sm);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all var(--transition-base);
+}
+
+.project-card:hover .project-card__result {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.project-card__view-btn {
+  position: absolute;
+  top: var(--space-lg);
+  right: var(--space-lg);
+  width: 40px;
+  height: 40px;
+  background: var(--color-white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-dark);
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all var(--transition-base);
+  box-shadow: var(--shadow-md);
+}
+
+.project-card:hover .project-card__view-btn {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ---------- Case Study ---------- */
+.case-study-hero {
+  background: var(--color-dark);
+  padding: calc(var(--header-height) + var(--space-4xl)) 0 var(--space-4xl);
+  position: relative;
+  overflow: hidden;
+}
+
+.case-study-hero__featured-image {
+  margin-top: var(--space-3xl);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  aspect-ratio: 21/9;
+  position: relative;
+}
+
+.case-study-info {
+  background: var(--color-off-white);
+  padding: var(--space-4xl) 0;
+}
+
+.case-study-info__grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--space-4xl);
+}
+
+.case-study-info__sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.info-item {
+  padding-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-item__label {
+  font-family: var(--font-eyebrow);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-green);
+  margin-bottom: 4px;
+}
+
+.info-item__value {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-dark);
+}
+
+.case-study-info__content {
+  max-width: 700px;
+}
+
+.case-study-section {
+  margin-bottom: var(--space-3xl);
+}
+
+.case-study-section__title {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: var(--space-lg);
+  color: var(--color-dark);
+}
+
+.case-study-section__text {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--color-gray-600);
+}
+
+/* Gallery */
+.case-study-gallery {
+  background: var(--color-white);
+  padding: var(--space-4xl) 0;
+  border-top: 1px solid var(--color-gray-200);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+.gallery-item {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 16/10;
+}
+
+.gallery-item--full {
+  grid-column: span 2;
+  aspect-ratio: 21/9;
+}
+
+/* Results */
+.case-study-results {
+  background: var(--color-dark);
+  padding: var(--space-4xl) 0;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-xl);
+  text-align: center;
+}
+
+.result-item__number {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-green);
+  margin-bottom: var(--space-xs);
+  letter-spacing: -0.02em;
+}
+
+.result-item__label {
+  font-size: 0.83rem;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+/* Case Study Testimonial */
+.case-study-testimonial {
+  background: var(--color-off-white);
+  padding: var(--space-4xl) 0;
+  border-top: 1px solid var(--color-gray-200);
+}
+
+.case-study-testimonial__quote {
+  font-family: var(--font-accent);
+  font-size: 1.5rem;
+  font-style: italic;
+  line-height: 1.6;
+  max-width: 750px;
+  margin: 0 auto var(--space-xl);
+  text-align: center;
+  color: var(--color-dark);
+}
+
+/* Next Project */
+.next-project {
+  background: var(--color-dark);
+  padding: var(--space-3xl) 0;
+  text-align: center;
+}
+
+.next-project__label {
+  font-family: var(--font-eyebrow);
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-green);
+  margin-bottom: var(--space-sm);
+}
+
+.next-project__title {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  color: var(--color-white);
+  transition: color var(--transition-fast);
+  font-weight: 600;
+}
+
+.next-project__title:hover {
+  color: var(--color-green);
+}
+
+/* ---------- Responsive Portfolio ---------- */
+@media (max-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .project-card--featured {
+    grid-column: span 2;
+    grid-row: span 1;
+    aspect-ratio: 21/9;
+  }
+
+  .case-study-info__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .results-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-item--full {
+    grid-column: span 1;
+    aspect-ratio: 16/10;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card--featured {
+    grid-column: span 1;
+  }
+
+  .results-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

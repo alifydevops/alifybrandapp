@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development Services — ALIFY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/services.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/premium.css">
+</head>
+<body>
+
+  <div class="loader"><div class="loader__text">ALIF<span>Y</span></div><div class="loader__bar"><div class="loader__bar-fill"></div></div></div>
+  <div class="scroll-progress"></div>
+  <div class="custom-cursor"></div>
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">ALIF<span>Y</span></a>
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li><a href="index.html" class="header__nav-link">Home</a></li>
+          <li><a href="about.html" class="header__nav-link">About</a></li>
+          <li><a href="services.html" class="header__nav-link active">Services</a></li>
+          <li><a href="portfolio.html" class="header__nav-link">Work</a></li>
+          <li><a href="blog.html" class="header__nav-link">Blog</a></li>
+          <li><a href="pricing.html" class="header__nav-link">Pricing</a></li>
+          <li><a href="contact.html" class="header__nav-link">Contact</a></li>
+        </ul>
+        <a href="start-project.html" class="header__cta btn-premium">Start a Project</a>
+      </nav>
+      <button class="header__menu-toggle" id="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+    <!-- ===== PREMIUM MOBILE MENU ===== -->
+  <nav class="mobile-nav-premium" id="mobile-nav">
+    <ul class="mobile-nav-premium__list">
+      <li class="mobile-nav-premium__item"><a href="index.html" class="mobile-nav-premium__link">Home</a></li>
+      <li class="mobile-nav-premium__item"><a href="about.html" class="mobile-nav-premium__link">About</a></li>
+      <li class="mobile-nav-premium__item"><a href="services.html" class="mobile-nav-premium__link">Services</a></li>
+      <li class="mobile-nav-premium__item"><a href="portfolio.html" class="mobile-nav-premium__link">Work</a></li>
+      <li class="mobile-nav-premium__item"><a href="blog.html" class="mobile-nav-premium__link">Blog</a></li>
+      <li class="mobile-nav-premium__item"><a href="pricing.html" class="mobile-nav-premium__link">Pricing</a></li>
+      <li class="mobile-nav-premium__item"><a href="contact.html" class="mobile-nav-premium__link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav-premium__cta">
+      <a href="start-project.html" class="btn btn--primary btn--lg btn-premium">Start a Project <i class="ph ph-arrow-right"></i></a>
+    </div>
+    <div class="mobile-nav-premium__social">
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="Dribbble"><i class="ph ph-dribbble-logo"></i></a>
+    </div>
+  </nav>
+
+
+
+  <!-- Service Hero -->
+  <section class="service-hero">
+    <div class="service-hero__grid-bg"></div>
+    <div class="container">
+      <div class="service-hero__content">
+        <div class="service-hero__icon"><i class="ph ph-code"></i></div>
+        <div class="eyebrow" style="margin-bottom: 1rem;">Service</div>
+        <h1 class="service-hero__heading text-split-chars">Web Development</h1>
+        <p class="service-hero__text">Custom-coded, high-performance websites built from scratch. No templates, no shortcuts — pure craftsmanship that scales with your business.</p>
+        <a href="#inquiry" class="btn btn--primary btn--lg">Get Started <i class="ph ph-arrow-right"></i></a>
+      </div>
+    
+      <div style="margin-top: 3rem; border-radius: var(--radius-xl); overflow: hidden;">
+        <img src="assets/images/services/web-dev.jpg" alt="Web Development" style="width: 100%; height: 400px; object-fit: cover;">
+      </div>
+    </div>
+  </section>
+
+  <!-- What's Included -->
+  <section class="service-includes">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-header__eyebrow">What's Included</div>
+        <h2 class="section-header__heading">Everything You Need for a <span class="text-accent">Perfect</span> Website</h2>
+      </div>
+      <div class="includes-list stagger-list">
+        <div class="includes-item animate-on-scroll animate-left">
+          <div class="includes-item__check"><i class="ph ph-check"></i></div>
+          <span class="includes-item__text">Custom code built with modern frameworks (React, Next.js, Vue)</span>
+        </div>
+        <div class="includes-item animate-on-scroll animate-left">
+          <div class="includes-item__check"><i class="ph ph-check"></i></div>
+          <span class="includes-item__text">Fully responsive design across all devices and screen sizes</span>
+        </div>
+        <div class="includes-item animate-on-scroll animate-left">
+          <div class="includes-item__check"><i class="ph ph-check"></i></div>
+          <span class="includes-item__text">Speed optimization — sub-2-second load times guaranteed</span>
+        </div>
+        <div class="includes-item animate-on-scroll animate-left">
+          <div class="includes-item__check"><i class="ph ph-check"></i></div>
+          <span class="includes-item__text">SEO-friendly architecture and clean semantic HTML</span>
+        </div>
+        <div class="includes-item animate-on-scroll animate-left">
+          <div class="includes-item__check"><i class="ph ph-check"></i></div>
+          <span class="includes-item__text">Smooth animations and micro-interactions (GSAP, Framer Motion)</span>
+        </div>
+        <div class="includes-item animate-on-scroll animate-left">
+          <div class="includes-item__check"><i class="ph ph-check"></i></div>
+          <span class="includes-item__text">CMS integration for easy content management</span>
+        </div>
+        <div class="includes-item animate-on-scroll animate-left">
+          <div class="includes-item__check"><i class="ph ph-check"></i></div>
+          <span class="includes-item__text">Cross-browser testing and QA before launch</span>
+        </div>
+        <div class="includes-item animate-on-scroll animate-left">
+          <div class="includes-item__check"><i class="ph ph-check"></i></div>
+          <span class="includes-item__text">SSL setup, hosting configuration, and deployment</span>
+        </div>
+        <div class="includes-item animate-on-scroll animate-left">
+          <div class="includes-item__check"><i class="ph ph-check"></i></div>
+          <span class="includes-item__text">Post-launch support and maintenance (30 days free)</span>
+        </div>
+        <div class="includes-item animate-on-scroll animate-left">
+          <div class="includes-item__check"><i class="ph ph-check"></i></div>
+          <span class="includes-item__text">Analytics setup and conversion tracking</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Process for This Service -->
+  <section class="service-process">
+    <div class="container">
+      <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
+        <div class="section-header__eyebrow" style="color: var(--color-green);">Our Process</div>
+        <h2 class="section-header__heading" style="color: var(--color-white);">How We Build Your <span class="text-accent" style="color: var(--color-sage);">Website</span></h2>
+      </div>
+      <div class="service-process__steps stagger-grid">
+        <div class="service-process-step animate-on-scroll">
+          <div class="service-process-step__number">01</div>
+          <h3 class="service-process-step__title">Discovery & Strategy</h3>
+          <p class="service-process-step__text">Deep-dive into your goals, audience, and competitors. Define the sitemap, features, and tech stack.</p>
+        </div>
+        <div class="service-process-step animate-on-scroll">
+          <div class="service-process-step__number">02</div>
+          <h3 class="service-process-step__title">UI/UX Design</h3>
+          <p class="service-process-step__text">Wireframes → mockups → interactive prototypes. We iterate until the design feels perfect.</p>
+        </div>
+        <div class="service-process-step animate-on-scroll">
+          <div class="service-process-step__number">03</div>
+          <h3 class="service-process-step__title">Development & Testing</h3>
+          <p class="service-process-step__text">Clean, modular code. Regular progress demos. Rigorous testing across all devices and browsers.</p>
+        </div>
+        <div class="service-process-step animate-on-scroll">
+          <div class="service-process-step__number">04</div>
+          <h3 class="service-process-step__title">Launch & Support</h3>
+          <p class="service-process-step__text">Deployment, monitoring, and ongoing support. We're here for the long haul.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools & Technologies -->
+  <section class="service-tools">
+    <div class="container">
+      <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
+        <div class="section-header__eyebrow">Tech Stack</div>
+        <h2 class="section-header__heading">Tools & Technologies <span class="text-accent">We Use</span></h2>
+      </div>
+      <div class="tools-row">
+        <div class="tool-badge animate-on-scroll animate-scale"><span class="tool-badge__icon"><i class="ph ph-code"></i></span> React</div>
+        <div class="tool-badge animate-on-scroll animate-scale"><span class="tool-badge__icon"><i class="ph ph-code"></i></span> Next.js</div>
+        <div class="tool-badge animate-on-scroll animate-scale"><span class="tool-badge__icon"><i class="ph ph-code"></i></span> Vue.js</div>
+        <div class="tool-badge animate-on-scroll animate-scale"><span class="tool-badge__icon"><i class="ph ph-code"></i></span> Node.js</div>
+        <div class="tool-badge animate-on-scroll animate-scale"><span class="tool-badge__icon"><i class="ph ph-file-php"></i></span> PHP</div>
+        <div class="tool-badge animate-on-scroll animate-scale"><span class="tool-badge__icon"><i class="ph ph-magic-wand"></i></span> GSAP</div>
+        <div class="tool-badge animate-on-scroll animate-scale"><span class="tool-badge__icon"><i class="ph ph-css3"></i></span> Tailwind CSS</div>
+        <div class="tool-badge animate-on-scroll animate-scale"><span class="tool-badge__icon"><i class="ph ph-database"></i></span> MongoDB</div>
+        <div class="tool-badge animate-on-scroll animate-scale"><span class="tool-badge__icon"><i class="ph ph-git-branch"></i></span> Git</div>
+        <div class="tool-badge animate-on-scroll animate-scale"><span class="tool-badge__icon"><i class="ph ph-cloud"></i></span> AWS</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related Work -->
+  <section class="featured-work" style="padding: var(--space-5xl) 0;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-header__eyebrow">Related Work</div>
+        <h2 class="section-header__heading">Projects in <span class="text-accent">Web Dev</span></h2>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <div class="portfolio-card__image" style="background: linear-gradient(135deg, #384166, #0B735F);"></div>
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category">Web Development</span>
+            <h3 class="portfolio-card__title">TechStart Platform</h3>
+            <p class="portfolio-card__result">+180% user engagement</p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-card__image" style="background: linear-gradient(135deg, #0D0D0D, #384166);"></div>
+          <div class="portfolio-card__overlay">
+            <span class="portfolio-card__category">Web Development</span>
+            <h3 class="portfolio-card__title">DataStream Dashboard</h3>
+            <p class="portfolio-card__result">Real-time analytics platform</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 2rem;">
+        <a href="portfolio.html" class="btn btn--outline">View All Work <i class="ph ph-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Snippet -->
+  <section class="service-pricing">
+    <div class="container">
+      <div class="pricing-snippet">
+        <div class="pricing-snippet__info">
+          <div class="pricing-snippet__label">Starting From</div>
+          <div class="pricing-snippet__amount">$2,500</div>
+          <div class="pricing-snippet__note">Custom projects quoted individually</div>
+        </div>
+        <a href="start-project.html" class="btn btn--primary btn--lg">Get Custom Quote <i class="ph ph-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs -->
+  <section class="process-faq">
+    <div class="container">
+      <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
+        <div class="section-header__eyebrow">FAQs</div>
+        <h2 class="section-header__heading">Web Development <span class="text-accent">Questions</span></h2>
+      </div>
+      <div class="process-faq__wrapper">
+        <div class="accordion">
+          <div class="accordion__item">
+            <button class="accordion__trigger">How long does a custom website take to build?<span class="accordion__icon"></span></button>
+            <div class="accordion__content"><div class="accordion__content-inner">Depending on complexity, a custom website typically takes 4-8 weeks from kickoff to launch. This includes discovery, design, development, testing, and deployment phases.</div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger">Do you use templates or build from scratch?<span class="accordion__icon"></span></button>
+            <div class="accordion__content"><div class="accordion__content-inner">We build 100% from scratch. No templates, no page builders. Every line of code is custom-written for your specific project, ensuring optimal performance and scalability.</div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger">What technologies do you use?<span class="accordion__icon"></span></button>
+            <div class="accordion__content"><div class="accordion__content-inner">We work with React, Next.js, Vue.js, Node.js, PHP, and more. The tech stack is chosen based on your project requirements, scalability needs, and long-term maintenance considerations.</div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger">Will my website be mobile-friendly?<span class="accordion__icon"></span></button>
+            <div class="accordion__content"><div class="accordion__content-inner">Absolutely. Every website we build is fully responsive and tested across all major devices and screen sizes — from phones to tablets to large desktops.</div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger">Do you provide post-launch support?<span class="accordion__icon"></span></button>
+            <div class="accordion__content"><div class="accordion__content-inner">Yes! Every project includes 30 days of free post-launch support. We also offer ongoing maintenance packages for continued updates, security patches, and feature additions.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mini Inquiry Form -->
+  <section class="service-inquiry" id="inquiry">
+    <div class="container">
+      <div class="mini-form">
+        <h3 class="mini-form__title">Interested in Web Development?</h3>
+        <form class="alify-form service-mini-form" data-service="Web Development">
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label>Project Details</label>
+            <textarea name="message" placeholder="Tell us about your project..." rows="4"></textarea>
+          </div>
+          <div class="alify-form__submit">
+            <button type="submit" class="btn btn--primary" style="width: 100%; justify-content: center;">Send Inquiry</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Related Blog Posts -->
+  <section class="blog-preview" style="padding: var(--space-4xl) 0;">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 2rem;">
+        <div class="section-header__eyebrow">Related Articles</div>
+        <h2 class="section-header__heading">Learn More About <span class="text-accent">Web Dev</span></h2>
+      </div>
+      <div class="blog-grid">
+        <a href="blog-single.html" class="blog-card animate-on-scroll">
+          <div class="blog-card__image"><img src="assets/images/blog/coding-dark.jpg" alt="Custom Code"></div>
+          <div class="blog-card__content">
+            <div class="blog-card__category">Web Development</div>
+            <h3 class="blog-card__title">Why Custom Code Beats Templates Every Time</h3>
+            <p class="blog-card__excerpt">Templates are tempting but custom code gives you performance, flexibility, and scalability.</p>
+            <div class="blog-card__meta"><span>Dec 15, 2025</span><span>•</span><span>5 min read</span></div>
+          </div>
+        </a>
+        <a href="blog-single.html" class="blog-card animate-on-scroll">
+          <div class="blog-card__image"><img src="assets/images/blog/coding-ide.jpg" alt="GSAP vs Framer"></div>
+          <div class="blog-card__content">
+            <div class="blog-card__category">Web Development</div>
+            <h3 class="blog-card__title">GSAP vs Framer Motion: Which Animation Library Wins?</h3>
+            <p class="blog-card__excerpt">We compare the two most popular animation libraries for modern web development.</p>
+            <div class="blog-card__meta"><span>Nov 12, 2025</span><span>•</span><span>7 min read</span></div>
+          </div>
+        </a>
+        <a href="blog-single.html" class="blog-card animate-on-scroll">
+          <div class="blog-card__image"><img src="assets/images/blog/developer-desk.jpg" alt="Web Performance"></div>
+          <div class="blog-card__content">
+            <div class="blog-card__category">Web Development</div>
+            <h3 class="blog-card__title">Web Performance Optimization: A Complete Guide</h3>
+            <p class="blog-card__excerpt">How to make your website lightning fast with modern optimization techniques.</p>
+            <div class="blog-card__meta"><span>Oct 28, 2025</span><span>•</span><span>8 min read</span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-banner__inner">
+        <h2 class="cta-banner__heading">Ready to Build Something <span class="text-accent">Amazing?</span></h2>
+        <a href="start-project.html" class="btn btn--primary btn--lg">Start Your Project <i class="ph ph-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+    <!-- ===== PREMIUM FOOTER ===== -->
+  <footer class="footer-premium">
+    <div class="container">
+      <div class="footer-premium__grid">
+        <div class="footer-premium__brand">
+          <div class="footer-premium__logo">ALIF<span>Y</span></div>
+          <p class="footer-premium__desc">A full-service digital agency crafting custom websites, brands, and marketing strategies that drive real business growth.</p>
+          <div class="footer-premium__social">
+            <a href="#" class="footer-premium__social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#" class="footer-premium__social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+            <a href="#" class="footer-premium__social-link" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+            <a href="#" class="footer-premium__social-link" aria-label="Dribbble"><i class="ph ph-dribbble-logo"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-premium__heading">Services</h4>
+          <div class="footer-premium__links">
+            <a href="service-single.html" class="footer-premium__link">Web Development</a>
+            <a href="service-single.html" class="footer-premium__link">WordPress</a>
+            <a href="service-single.html" class="footer-premium__link">Shopify</a>
+            <a href="service-single.html" class="footer-premium__link">Digital Marketing</a>
+            <a href="service-single.html" class="footer-premium__link">SEO</a>
+            <a href="service-single.html" class="footer-premium__link">UI/UX Design</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-premium__heading">Company</h4>
+          <div class="footer-premium__links">
+            <a href="about.html" class="footer-premium__link">About Us</a>
+            <a href="portfolio.html" class="footer-premium__link">Our Work</a>
+            <a href="process.html" class="footer-premium__link">Process</a>
+            <a href="pricing.html" class="footer-premium__link">Pricing</a>
+            <a href="blog.html" class="footer-premium__link">Blog</a>
+            <a href="careers.html" class="footer-premium__link">Careers</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-premium__newsletter">
+            <h4 class="footer-premium__newsletter-title">Stay Updated</h4>
+            <p class="footer-premium__newsletter-text">Get the latest insights and updates delivered to your inbox.</p>
+            <form class="footer-premium__form newsletter-form">
+              <input type="email" name="email" class="footer-premium__input" placeholder="Your email" required>
+              <button type="submit" class="footer-premium__btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="footer-premium__bottom">
+        <p class="footer-premium__copyright">© 2026 ALIFY. All rights reserved.</p>
+        <div class="footer-premium__bottom-links">
+          <a href="privacy.html" class="footer-premium__bottom-link">Privacy Policy</a>
+          <a href="privacy.html" class="footer-premium__bottom-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-cta"><button class="floating-cta__btn"><i class="ph ph-chat-circle"></i></button></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/premium.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="gsap/animations.js"></script>
+  <script src="gsap/services-gsap.js"></script>
+</body>
+</html>

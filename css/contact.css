@@ -1,0 +1,280 @@
+/* ============================================
+   ALIFY - Contact Page Styles (Fixed)
+   ============================================ */
+
+.contact-section {
+  background: var(--color-off-white);
+  padding: var(--space-5xl) 0;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: var(--space-4xl);
+}
+
+.contact-form {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: var(--space-3xl);
+  border: 1px solid var(--color-gray-200);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-form__title {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: var(--space-xl);
+  color: var(--color-dark);
+}
+
+.form-group {
+  margin-bottom: var(--space-lg);
+}
+
+.form-group label {
+  display: block;
+  font-family: var(--font-eyebrow);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-gray-600);
+  margin-bottom: var(--space-sm);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-md);
+  font-size: 0.92rem;
+  color: var(--color-dark);
+  background: var(--color-off-white);
+  outline: none;
+  transition: all var(--transition-fast);
+  font-family: var(--font-body);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: var(--color-gray-400);
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: var(--color-green);
+  box-shadow: 0 0 0 3px rgba(12, 220, 42, 0.08);
+  background: var(--color-white);
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-group .error {
+  font-size: 0.72rem;
+  color: #dc3545;
+  margin-top: 4px;
+  display: none;
+}
+
+.form-group.error input,
+.form-group.error textarea {
+  border-color: #dc3545;
+}
+
+.form-group.error .error {
+  display: block;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+}
+
+/* Contact Info */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+.contact-info__item {
+  display: flex;
+  gap: var(--space-lg);
+}
+
+.contact-info__icon {
+  width: 48px;
+  height: 48px;
+  background: rgba(12, 220, 42, 0.07);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-teal);
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.contact-info__label {
+  font-family: var(--font-eyebrow);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-green);
+  margin-bottom: 4px;
+}
+
+.contact-info__value {
+  font-size: 0.95rem;
+  color: var(--color-dark);
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.contact-info__value a {
+  transition: color var(--transition-fast);
+}
+
+.contact-info__value a:hover {
+  color: var(--color-green);
+}
+
+/* Map */
+.contact-map {
+  margin-top: var(--space-2xl);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 16/9;
+  border: 1px solid var(--color-gray-200);
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Social Links */
+.contact-social {
+  display: flex;
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
+}
+
+.contact-social__link {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--color-gray-200);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  color: var(--color-gray-600);
+  transition: all var(--transition-fast);
+}
+
+.contact-social__link:hover {
+  border-color: var(--color-green);
+  color: var(--color-green);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(12, 220, 42, 0.15);
+}
+
+/* ---------- Start a Project ---------- */
+.project-section {
+  background: var(--color-off-white);
+  padding: var(--space-5xl) 0;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: var(--space-4xl);
+}
+
+.project-form {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: var(--space-3xl);
+  border: 1px solid var(--color-gray-200);
+  box-shadow: var(--shadow-sm);
+}
+
+.project-form__title {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+  color: var(--color-dark);
+}
+
+.project-form__subtitle {
+  font-size: 0.92rem;
+  color: var(--color-gray-500);
+  margin-bottom: var(--space-2xl);
+}
+
+/* What Happens Next */
+.what-next {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+.what-next__step {
+  display: flex;
+  gap: var(--space-lg);
+  align-items: flex-start;
+}
+
+.what-next__step-number {
+  width: 40px;
+  height: 40px;
+  background: rgba(12, 220, 42, 0.08);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-green);
+  flex-shrink: 0;
+}
+
+.what-next__step-title {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--color-dark);
+}
+
+.what-next__step-text {
+  font-size: 0.83rem;
+  color: var(--color-gray-500);
+  line-height: 1.6;
+}
+
+/* ---------- Responsive Contact ---------- */
+@media (max-width: 1024px) {
+  .contact-grid,
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

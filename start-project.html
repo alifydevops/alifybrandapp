@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Start a Project — ALIFY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/premium.css">
+</head>
+<body>
+  <div class="loader"><div class="loader__text">ALIF<span>Y</span></div><div class="loader__bar"><div class="loader__bar-fill"></div></div></div>
+  <div class="scroll-progress"></div>
+  <div class="custom-cursor"></div>
+
+  <header class="header"><div class="header__inner"><a href="index.html" class="header__logo">ALIF<span>Y</span></a><nav class="header__nav"><ul class="header__nav-list"><li><a href="index.html" class="header__nav-link">Home</a></li><li><a href="about.html" class="header__nav-link">About</a></li><li><a href="services.html" class="header__nav-link">Services</a></li><li><a href="portfolio.html" class="header__nav-link">Work</a></li><li><a href="blog.html" class="header__nav-link">Blog</a></li><li><a href="pricing.html" class="header__nav-link">Pricing</a></li><li><a href="contact.html" class="header__nav-link">Contact</a></li></ul><a href="start-project.html" class="header__cta active">Start a Project</a></nav><button class="header__menu-toggle" id="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></div></div></header>
+    <!-- ===== PREMIUM MOBILE MENU ===== -->
+  <nav class="mobile-nav-premium" id="mobile-nav">
+    <ul class="mobile-nav-premium__list">
+      <li class="mobile-nav-premium__item"><a href="index.html" class="mobile-nav-premium__link">Home</a></li>
+      <li class="mobile-nav-premium__item"><a href="about.html" class="mobile-nav-premium__link">About</a></li>
+      <li class="mobile-nav-premium__item"><a href="services.html" class="mobile-nav-premium__link">Services</a></li>
+      <li class="mobile-nav-premium__item"><a href="portfolio.html" class="mobile-nav-premium__link">Work</a></li>
+      <li class="mobile-nav-premium__item"><a href="blog.html" class="mobile-nav-premium__link">Blog</a></li>
+      <li class="mobile-nav-premium__item"><a href="pricing.html" class="mobile-nav-premium__link">Pricing</a></li>
+      <li class="mobile-nav-premium__item"><a href="contact.html" class="mobile-nav-premium__link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav-premium__cta">
+      <a href="start-project.html" class="btn btn--primary btn--lg btn-premium">Start a Project <i class="ph ph-arrow-right"></i></a>
+    </div>
+    <div class="mobile-nav-premium__social">
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+      <a href="#" class="mobile-nav-premium__social-link" aria-label="Dribbble"><i class="ph ph-dribbble-logo"></i></a>
+    </div>
+  </nav>
+
+
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__eyebrow eyebrow">Let's Build Together</div>
+      <h1 class="page-hero__heading">Let's Build Something <span class="text-accent" style="color: var(--color-sage);">Great</span></h1>
+      <p class="page-hero__text">Tell us about your project and we'll get back to you within 24 hours with a tailored plan.</p>
+    </div>
+  </section>
+
+  <!-- Project Form Section -->
+  <section class="project-section">
+    <div class="container">
+      <div class="project-grid">
+        <!-- Main Form -->
+        <div class="project-form reveal-left">
+          <h2 class="project-form__title">Project Details</h2>
+          <p class="project-form__subtitle">Fill out the form below and we'll reach out to discuss your project.</p>
+
+          <form id="project-form" class="alify-form">
+            <div class="alify-form__row">
+              <div class="form-group">
+                <label>Full Name *</label>
+                <input type="text" name="name" placeholder="John Doe" required>
+                <span class="error"></span>
+              </div>
+              <div class="form-group">
+                <label>Email *</label>
+                <input type="email" name="email" placeholder="john@company.com" required>
+                <span class="error"></span>
+              </div>
+            </div>
+
+            <div class="alify-form__row">
+              <div class="form-group">
+                <label>Phone</label>
+                <input type="tel" name="phone" placeholder="+1 (555) 123-4567">
+                <span class="error"></span>
+              </div>
+              <div class="form-group">
+                <label>Company</label>
+                <input type="text" name="company" placeholder="Your company name">
+              </div>
+            </div>
+
+            <div class="alify-form__row">
+              <div class="form-group">
+                <label>Service Interested In *</label>
+                <select name="service" class="form-select" required>
+                  <option value="">Select a service</option>
+                  <option>Web Development</option>
+                  <option>WordPress Development</option>
+                  <option>Shopify Development</option>
+                  <option>Digital Marketing</option>
+                  <option>SEO</option>
+                  <option>Content Writing</option>
+                  <option>UI/UX Design</option>
+                  <option>Logo Design</option>
+                  <option>Graphic Design</option>
+                  <option>Multiple Services</option>
+                </select>
+                <span class="error"></span>
+              </div>
+              <div class="form-group">
+                <label>Budget Range *</label>
+                <select name="budget" class="form-select" required>
+                  <option value="">Select budget range</option>
+                  <option>$1,000 - $2,500</option>
+                  <option>$2,500 - $5,000</option>
+                  <option>$5,000 - $10,000</option>
+                  <option>$10,000 - $25,000</option>
+                  <option>$25,000+</option>
+                  <option>Not sure yet</option>
+                </select>
+                <span class="error"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Project Details *</label>
+              <textarea name="details" placeholder="Tell us about your project — goals, timeline, any specific requirements..." rows="5" required></textarea>
+              <span class="error"></span>
+            </div>
+
+            <div class="form-group">
+              <label>Attachments (Optional)</label>
+              <div class="file-upload">
+                <input type="file" name="attachment" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg">
+                <div class="file-upload__icon"><i class="ph ph-upload-simple"></i></div>
+                <div class="file-upload__text"><strong>Click to upload</strong> or drag and drop<br>PDF, DOC, PNG, JPG (max 10MB)</div>
+              </div>
+            </div>
+
+            <div class="alify-form__submit">
+              <button type="submit" class="btn btn--primary btn--lg">Submit Project Request <i class="ph ph-paper-plane-tilt"></i></button>
+            </div>
+
+            <div class="form-success">
+              <div class="form-success__icon"><i class="ph ph-check-circle"></i></div>
+              <h3 class="form-success__title">Request Submitted!</h3>
+              <p class="form-success__text">We'll review your project details and get back to you within 24 hours.</p>
+            </div>
+          </form>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="reveal-right">
+          <h3 class="heading-sm" style="margin-bottom: 2rem;">What Happens Next?</h3>
+          <div class="what-next">
+            <div class="what-next__step">
+              <div class="what-next__step-number">1</div>
+              <div>
+                <h4 class="what-next__step-title">We Review Your Request</h4>
+                <p class="what-next__step-text">Our team reviews your project details and requirements within 24 hours.</p>
+              </div>
+            </div>
+            <div class="what-next__step">
+              <div class="what-next__step-number">2</div>
+              <div>
+                <h4 class="what-next__step-title">We Schedule a Call</h4>
+                <p class="what-next__step-text">We'll set up a discovery call to discuss your goals, ask questions, and understand your vision better.</p>
+              </div>
+            </div>
+            <div class="what-next__step">
+              <div class="what-next__step-number">3</div>
+              <div>
+                <h4 class="what-next__step-title">We Send a Proposal</h4>
+                <p class="what-next__step-text">Within 3-5 business days, you'll receive a detailed proposal with timeline, scope, and pricing.</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 3rem; padding: 2rem; background: var(--color-white); border-radius: var(--radius-lg); border: 1px solid rgba(0,0,0,0.04);">
+            <h4 class="heading-sm" style="margin-bottom: 1rem; font-size: 1rem;">Quick FAQ</h4>
+            <div class="accordion" style="border-top: none;">
+              <div class="accordion__item"><button class="accordion__trigger" style="font-size: 0.9rem; padding: 12px 0;">Is the consultation free?<span class="accordion__icon"></span></button><div class="accordion__content"><div class="accordion__content-inner" style="font-size: 0.85rem;">Yes! The initial discovery call and consultation are completely free with no obligation.</div></div></div>
+              <div class="accordion__item"><button class="accordion__trigger" style="font-size: 0.9rem; padding: 12px 0;">How soon can you start?<span class="accordion__icon"></span></button><div class="accordion__content"><div class="accordion__content-inner" style="font-size: 0.85rem;">Depending on our current workload, we can typically kick off new projects within 1-2 weeks of proposal approval.</div></div></div>
+              <div class="accordion__item"><button class="accordion__trigger" style="font-size: 0.9rem; padding: 12px 0;">Do you sign NDAs?<span class="accordion__icon"></span></button><div class="accordion__content"><div class="accordion__content-inner" style="font-size: 0.85rem;">Absolutely. We're happy to sign NDAs before discussing sensitive project details.</div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container"><div class="cta-banner__inner"><h2 class="cta-banner__heading">Prefer a Simpler <span class="text-accent">Approach?</span></h2><p class="cta-banner__text">Just send us a quick message and we'll take it from there.</p><a href="contact.html" class="btn btn--secondary">Simple Contact Form <i class="ph ph-arrow-right"></i></a></div></div>
+  </section>
+
+    <!-- ===== PREMIUM FOOTER ===== -->
+  <footer class="footer-premium">
+    <div class="container">
+      <div class="footer-premium__grid">
+        <div class="footer-premium__brand">
+          <div class="footer-premium__logo">ALIF<span>Y</span></div>
+          <p class="footer-premium__desc">A full-service digital agency crafting custom websites, brands, and marketing strategies that drive real business growth.</p>
+          <div class="footer-premium__social">
+            <a href="#" class="footer-premium__social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#" class="footer-premium__social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+            <a href="#" class="footer-premium__social-link" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+            <a href="#" class="footer-premium__social-link" aria-label="Dribbble"><i class="ph ph-dribbble-logo"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-premium__heading">Services</h4>
+          <div class="footer-premium__links">
+            <a href="service-single.html" class="footer-premium__link">Web Development</a>
+            <a href="service-single.html" class="footer-premium__link">WordPress</a>
+            <a href="service-single.html" class="footer-premium__link">Shopify</a>
+            <a href="service-single.html" class="footer-premium__link">Digital Marketing</a>
+            <a href="service-single.html" class="footer-premium__link">SEO</a>
+            <a href="service-single.html" class="footer-premium__link">UI/UX Design</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-premium__heading">Company</h4>
+          <div class="footer-premium__links">
+            <a href="about.html" class="footer-premium__link">About Us</a>
+            <a href="portfolio.html" class="footer-premium__link">Our Work</a>
+            <a href="process.html" class="footer-premium__link">Process</a>
+            <a href="pricing.html" class="footer-premium__link">Pricing</a>
+            <a href="blog.html" class="footer-premium__link">Blog</a>
+            <a href="careers.html" class="footer-premium__link">Careers</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-premium__newsletter">
+            <h4 class="footer-premium__newsletter-title">Stay Updated</h4>
+            <p class="footer-premium__newsletter-text">Get the latest insights and updates delivered to your inbox.</p>
+            <form class="footer-premium__form newsletter-form">
+              <input type="email" name="email" class="footer-premium__input" placeholder="Your email" required>
+              <button type="submit" class="footer-premium__btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="footer-premium__bottom">
+        <p class="footer-premium__copyright">© 2026 ALIFY. All rights reserved.</p>
+        <div class="footer-premium__bottom-links">
+          <a href="privacy.html" class="footer-premium__bottom-link">Privacy Policy</a>
+          <a href="privacy.html" class="footer-premium__bottom-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/premium.js"></script><script src="js/forms.js"></script>
+  <script src="gsap/animations.js"></script><script src="gsap/pages-gsap.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', function() { initProjectAnimations(); });</script>
+</body>
+</html>

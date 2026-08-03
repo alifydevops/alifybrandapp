@@ -1,0 +1,166 @@
+/* ============================================
+   ALIFY - Careers Page Styles
+   ============================================ */
+
+.careers-section {
+  background: var(--color-off-white);
+  padding: var(--space-5xl) 0;
+}
+
+/* Perks Section */
+.careers-perks {
+  background: var(--color-dark);
+  padding: var(--space-5xl) 0;
+}
+
+.perks-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-xl);
+}
+
+.perk-card {
+  text-align: center;
+  padding: var(--space-2xl);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-base);
+}
+
+.perk-card:hover {
+  border-color: rgba(12, 220, 42, 0.2);
+  background: rgba(255,255,255,0.02);
+}
+
+.perk-card__icon {
+  font-size: 2.5rem;
+  color: var(--color-green);
+  margin-bottom: var(--space-md);
+}
+
+.perk-card__title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-white);
+  margin-bottom: var(--space-xs);
+}
+
+.perk-card__text {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.5;
+}
+
+/* Open Positions */
+.positions-list {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.position-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl) var(--space-2xl);
+  border: 1px solid rgba(0,0,0,0.04);
+  margin-bottom: var(--space-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all var(--transition-base);
+}
+
+.position-card:hover {
+  border-color: rgba(12, 220, 42, 0.2);
+  transform: translateX(4px);
+  box-shadow: var(--shadow-sm);
+}
+
+.position-card__info {
+  flex: 1;
+}
+
+.position-card__title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: var(--space-xs);
+}
+
+.position-card__meta {
+  display: flex;
+  gap: var(--space-lg);
+  font-size: 0.8rem;
+  color: var(--color-navy);
+  opacity: 0.6;
+}
+
+.position-card__apply {
+  padding: 10px 24px;
+  background: var(--color-dark);
+  color: var(--color-white);
+  border-radius: var(--radius-full);
+  font-family: var(--font-eyebrow);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: all var(--transition-fast);
+}
+
+.position-card__apply:hover {
+  background: var(--color-green);
+  color: var(--color-dark);
+}
+
+/* Culture Photos */
+.careers-culture {
+  background: var(--color-off-white);
+  padding: var(--space-4xl) 0;
+}
+
+.culture-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+}
+
+.culture-item {
+  aspect-ratio: 1;
+  border-radius: var(--radius-lg);
+  background: var(--color-sand);
+  overflow: hidden;
+}
+
+.culture-item:first-child {
+  grid-column: span 2;
+  grid-row: span 2;
+  aspect-ratio: auto;
+}
+
+/* ---------- Responsive Careers ---------- */
+@media (max-width: 1024px) {
+  .perks-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .culture-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .perks-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .position-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+
+  .position-card__apply {
+    align-self: flex-start;
+  }
+}
